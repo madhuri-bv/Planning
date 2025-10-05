@@ -1,0 +1,1001 @@
+category,profession,sub_profession,skills,recommended_resources
+Creative,Graphic Designer,Brand Designer,Adobe Illustrator; Creativity; Adobe Photoshop; Branding,LinkedIn Learning: Branding; Udemy: Adobe Photoshop
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Brand Strategy; Communication,LinkedIn Learning: Communication; Udemy: Marketing; Coursera: Brand Strategy
+Sports,Coach,Assistant Coach,Motivation; Training; Strategy,YouTube: Motivation Techniques; Udemy: Sports Strategy; Coursera: Coaching Skills
+Finance,Financial Analyst,Investment Analyst,Excel; Data Analysis; Financial Modeling; Risk Management; Accounting,Coursera: Financial Markets; Udemy: Excel for Finance
+Healthcare,Pharmacist,Clinical Pharmacist,Drug Interaction; Prescription Management; Pharmacology; Regulatory Knowledge,edX: Pharmacy Practice; Coursera: Drug Commercialization
+Creative,Writer,Content Writer,Writing; Editing; Research; SEO,edX: Technical Writing; Udemy: Content Writing
+IT,Cloud Computing,Site Reliability Engineer,Azure; AWS; Kubernetes; Docker; Terraform; CI/CD,Coursera: Cloud Computing Basics; AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners
+Creative,Graphic Designer,UX/UI Designer,Adobe Illustrator; Branding; Creativity; Adobe Photoshop,LinkedIn Learning: Branding; Coursera: Graphic Design; Udemy: Adobe Photoshop
+Marketing,Brand Manager,Product Brand Manager,Marketing; Brand Strategy; Communication,Udemy: Marketing; LinkedIn Learning: Communication; Coursera: Brand Strategy
+IT,Blockchain,Smart Contract Developer,Solidity; Cryptography; Consensus Algorithms; Decentralized Apps,edX: Blockchain for Business; Coursera: Blockchain Basics; Udemy: Ethereum and Solidity
+Business,Business Analyst,Process Analyst,Process Improvement; Requirement Gathering; Stakeholder Management,edX: Systems Analysis; Udemy: Process Improvement
+Business,Business Analyst,Systems Analyst,Process Improvement; Stakeholder Management; Requirement Gathering,Coursera: Business Analysis; Udemy: Process Improvement; edX: Systems Analysis
+Education,Professor,Associate Professor,Publication; Teaching; Research; Academic Writing,edX: Higher Education; Udemy: Research Methods
+Trades,Plumber,Commercial Plumber,Blueprint Reading; Pipefitting; Repair,Udemy: Pipefitting; Coursera: Plumbing Basics
+Sports,Coach,Assistant Coach,Strategy; Training; Motivation,Udemy: Sports Strategy; YouTube: Motivation Techniques
+Marketing,Influencer,Social Media Influencer,Social Media; Audience Engagement; Content Creation,Udemy: Social Media Marketing; YouTube Creator Academy
+IT,Blockchain,Smart Contract Developer,Solidity; Decentralized Apps; Consensus Algorithms; Smart Contracts; Cryptography,Udemy: Ethereum and Solidity; Coursera: Blockchain Basics
+Education,Professor,Associate Professor,Teaching; Academic Writing; Research; Publication,Coursera: Academic Writing; Udemy: Research Methods; edX: Higher Education
+Marketing,Brand Manager,Product Brand Manager,Marketing; Communication; Brand Strategy,LinkedIn Learning: Communication; Udemy: Marketing
+Sports,Sports Analyst,Game Analyst,Data Analysis; Game Analysis; Communication,edX: Sports Management; Udemy: Data Analysis
+Business,Project Manager,Agile Project Manager,Project Planning; Risk Management; Team Leadership,edX: Risk Management; Coursera: Project Management
+Marketing,Digital Marketer,PPC Specialist,Content Marketing; Social Media; Google Analytics; SEO,Google Digital Garage; Coursera: Digital Marketing; Udemy: SEO Training
+Healthcare,Therapist,Physical Therapist,Patient Care; Therapeutic Techniques; Communication; Rehabilitation,Udemy: Speech Therapy; Coursera: Physical Therapy
+Healthcare,Therapist,Physical Therapist,Rehabilitation; Communication; Therapeutic Techniques; Patient Care,Udemy: Speech Therapy; edX: Rehabilitation Sciences
+Finance,Financial Planner,Wealth Manager,Retirement Planning; Investment Strategies; Portfolio Management,Coursera: Retirement Planning; Udemy: Wealth Management
+Creative,Photographer,Portrait Photographer,Lighting; Editing; Camera Operation,Coursera: Photography; YouTube: Photography Tips
+Marketing,Influencer,Content Creator,Content Creation; Audience Engagement; Social Media,Instagram for Business; Udemy: Social Media Marketing; YouTube Creator Academy
+Finance,Financial Analyst,Investment Analyst,Data Analysis; Financial Modeling; Accounting; Excel; Risk Management,Udemy: Excel for Finance; Coursera: Financial Markets
+Education,Instructional Designer,Curriculum Developer,Storyboarding; E-learning Tools; Assessment Design,Udemy: Instructional Design; edX: Curriculum Development; Coursera: E-learning Design
+Marketing,Digital Marketer,PPC Specialist,Social Media; Content Marketing; SEO; Google Analytics,Udemy: SEO Training; Google Digital Garage; Coursera: Digital Marketing
+Creative,Video Editor,Film Editor,Graphic Design; Editing Software; Storytelling,Coursera: Video Editing; YouTube: Video Tutorials; Udemy: Film Editing
+Finance,Financial Analyst,Risk Analyst,Financial Modeling; Excel; Risk Management; Accounting; Data Analysis,edX: Investment Management; Coursera: Financial Markets
+Marketing,Market Research Analyst,Data Analyst,Reporting; Data Analysis; Survey Design,Udemy: Survey Design; edX: Consumer Behavior
+Marketing,Digital Marketer,Content Marketer,Content Marketing; Google Analytics; Social Media; SEO,Google Digital Garage; Udemy: SEO Training; Coursera: Digital Marketing
+Finance,Auditor,Internal Auditor,Compliance; Report Writing; Internal Controls; Risk Assessment,Udemy: Internal Controls; edX: Financial Auditing
+Finance,Financial Analyst,Risk Analyst,Excel; Accounting; Financial Modeling; Risk Management; Data Analysis,edX: Investment Management; Udemy: Excel for Finance
+Finance,Trader,Forex Trader,Trading Platforms; Market Analysis; Risk Management,Udemy: Forex Trading; Investopedia: Stock Market; Coursera: Trading Basics
+Finance,Trader,Forex Trader,Risk Management; Market Analysis; Trading Platforms,Udemy: Forex Trading; Coursera: Trading Basics
+Finance,Auditor,External Auditor,Report Writing; Internal Controls; Risk Assessment; Compliance,Coursera: Auditing; Udemy: Internal Controls
+Business,Business Analyst,Systems Analyst,Stakeholder Management; Requirement Gathering; Process Improvement,edX: Systems Analysis; Coursera: Business Analysis
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,Coursera: Photography; YouTube: Photography Tips; Udemy: Lighting Techniques
+Finance,Auditor,Internal Auditor,Risk Assessment; Compliance; Report Writing; Internal Controls,Udemy: Internal Controls; Coursera: Auditing
+Sports,Sports Analyst,Game Analyst,Communication; Data Analysis; Game Analysis,Udemy: Data Analysis; Coursera: Sports Analytics
+Creative,Writer,Copywriter,Editing; SEO; Writing; Research,Coursera: Writing Skills; edX: Technical Writing
+Sports,Sports Official,Umpire,Communication; Rule Enforcement; Fair Play,Coursera: Sports Officiating; YouTube: Referee Training; Udemy: Rules and Regulations
+Finance,Financial Planner,Estate Planner,Retirement Planning; Portfolio Management; Investment Strategies,Udemy: Wealth Management; edX: Portfolio Management
+Finance,Accountant,Tax Accountant,Tax Preparation; Bookkeeping; Auditing; Accounting Software,edX: Financial Accounting; Coursera: Accounting Basics
+Healthcare,Nurse,Nurse Anesthetist,Patient Care; Monitoring; BLS; Compassion,Udemy: Nursing Skills; Coursera: Nursing Fundamentals; edX: Patient Care
+Education,Counselor,Academic Counselor,Problem Solving; Advising; Active Listening; Empathy,Udemy: Career Counseling; Coursera: Counseling Skills; edX: Psychology
+Finance,Auditor,Internal Auditor,Risk Assessment; Report Writing; Internal Controls; Compliance,edX: Financial Auditing; Coursera: Auditing; Udemy: Internal Controls
+Healthcare,Therapist,Physical Therapist,Communication; Patient Care; Rehabilitation; Therapeutic Techniques,Udemy: Speech Therapy; Coursera: Physical Therapy; edX: Rehabilitation Sciences
+Healthcare,Doctor,Pediatrician,Diagnosis; Emergency Response; Surgery; Communication; Patient Care,Medscape: Clinical Updates; Coursera: Anatomy Specialization; Khan Academy: Health & Medicine
+Sports,Sports Analyst,Game Analyst,Game Analysis; Data Analysis; Communication,Udemy: Data Analysis; Coursera: Sports Analytics
+Creative,Graphic Designer,Brand Designer,Branding; Adobe Photoshop; Adobe Illustrator; Creativity,Udemy: Adobe Photoshop; Coursera: Graphic Design
+IT,AI Engineer,Computer Vision Engineer,Computer Vision; TensorFlow; PyTorch; Python; Neural Networks; Deep Learning,Coursera: AI For Everyone; edX: Artificial Intelligence
+IT,Software Developer,Frontend Developer,Programming; Debugging; Version Control; API Design; Agile Methodologies; Problem Solving,Coursera: Python for Everybody; Udemy: The Complete Web Developer Bootcamp
+IT,Cybersecurity,Security Engineer,Risk Assessment; Network Security; Incident Response; Forensics,Coursera: IBM Cybersecurity Analyst; Udemy: Ethical Hacking
+Trades,HVAC Technician,Maintenance Technician,Maintenance; Installation; Troubleshooting,Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Finance,Financial Planner,Wealth Manager,Retirement Planning; Investment Strategies; Portfolio Management,edX: Portfolio Management; Coursera: Retirement Planning
+Finance,Trader,Forex Trader,Trading Platforms; Risk Management; Market Analysis,Udemy: Forex Trading; Coursera: Trading Basics
+Business,Project Manager,Waterfall Project Manager,Risk Management; Team Leadership; Project Planning,Udemy: Agile Methodologies; edX: Risk Management; Coursera: Project Management
+Marketing,Brand Manager,Product Brand Manager,Marketing; Brand Strategy; Communication,LinkedIn Learning: Communication; Coursera: Brand Strategy
+Finance,Auditor,Internal Auditor,Risk Assessment; Compliance; Report Writing; Internal Controls,Coursera: Auditing; Udemy: Internal Controls; edX: Financial Auditing
+IT,Blockchain,Smart Contract Developer,Cryptography; Solidity; Consensus Algorithms; Smart Contracts,Udemy: Ethereum and Solidity; edX: Blockchain for Business
+Creative,Photographer,Portrait Photographer,Lighting; Editing; Camera Operation,YouTube: Photography Tips; Udemy: Lighting Techniques; Coursera: Photography
+Finance,Accountant,Management Accountant,Bookkeeping; Tax Preparation; Accounting Software; Auditing,Udemy: Tax Preparation; Coursera: Accounting Basics; edX: Financial Accounting
+Creative,Photographer,Portrait Photographer,Editing; Lighting; Camera Operation,YouTube: Photography Tips; Udemy: Lighting Techniques
+Marketing,Public Relations Specialist,Crisis Management,Crisis Management; Media Relations; Communication,LinkedIn Learning: Media Relations; Coursera: PR Basics
+Education,Professor,Assistant Professor,Teaching; Research; Academic Writing; Publication,Coursera: Academic Writing; edX: Higher Education; Udemy: Research Methods
+Finance,Accountant,Tax Accountant,Bookkeeping; Tax Preparation; Accounting Software; Auditing,Udemy: Tax Preparation; edX: Financial Accounting
+Healthcare,Pharmacist,Clinical Pharmacist,Pharmacology; Regulatory Knowledge; Drug Interaction; Prescription Management,Udemy: Pharmacology; Coursera: Drug Commercialization; edX: Pharmacy Practice
+Healthcare,Therapist,Occupational Therapist,Communication; Rehabilitation; Patient Care; Therapeutic Techniques,edX: Rehabilitation Sciences; Udemy: Speech Therapy
+Creative,Graphic Designer,Brand Designer,Adobe Illustrator; Adobe Photoshop; Branding; Creativity,Coursera: Graphic Design; Udemy: Adobe Photoshop; LinkedIn Learning: Branding
+Education,Teacher,High School Teacher,Lesson Planning; Curriculum Development; Classroom Management; Student Assessment,edX: Education; Coursera: Teaching Strategies; Udemy: Classroom Management
+Sports,Athlete,Professional Athlete,Discipline; Physical Fitness; Teamwork,Coursera: Sports Science; Udemy: Physical Training
+Creative,Animator,3D Animator,Creativity; Storytelling; Animation Software,Coursera: Animation Basics; Udemy: 3D Animation
+Finance,Accountant,Forensic Accountant,Tax Preparation; Bookkeeping; Auditing; Accounting Software,Coursera: Accounting Basics; Udemy: Tax Preparation
+Business,Entrepreneur,Tech Startup Founder,Leadership; Business Strategy; Fundraising,Coursera: Entrepreneurship; edX: Business Management; Udemy: Startup Strategies
+Business,HR Specialist,Recruitment Specialist,Employee Relations; Compliance; Recruitment,Udemy: Recruitment; LinkedIn Learning: Employee Relations
+Business,Entrepreneur,Tech Startup Founder,Business Strategy; Leadership; Fundraising,Coursera: Entrepreneurship; Udemy: Startup Strategies
+Business,Consultant,Strategy Consultant,Problem Solving; Industry Knowledge; Communication,Udemy: Problem Solving; Coursera: Consulting Fundamentals; LinkedIn Learning: Industry Insights
+Trades,Welder,Pipe Welder,Welding Techniques; Blueprint Reading; Safety,Udemy: Blueprint Reading; Coursera: Welding Techniques; edX: Welding Safety
+Finance,Financial Analyst,Budget Analyst,Excel; Financial Modeling; Accounting; Data Analysis,edX: Investment Management; Coursera: Financial Markets; Udemy: Excel for Finance
+Education,Professor,Assistant Professor,Publication; Teaching; Academic Writing; Research,Coursera: Academic Writing; Udemy: Research Methods
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,Coursera: Photography; YouTube: Photography Tips
+Business,HR Specialist,Employee Relations Specialist,Compliance; Employee Relations; Recruitment,LinkedIn Learning: Employee Relations; Coursera: HR Management; Udemy: Recruitment
+IT,AI Engineer,Robotics Engineer,PyTorch; Neural Networks; Computer Vision; Python,edX: Artificial Intelligence; Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+Finance,Accountant,Forensic Accountant,Auditing; Accounting Software; Bookkeeping; Tax Preparation,edX: Financial Accounting; Udemy: Tax Preparation
+Marketing,Public Relations Specialist,Media Relations,Crisis Management; Media Relations; Communication,Coursera: PR Basics; LinkedIn Learning: Media Relations
+Healthcare,Medical Technician,Surgical Technician,Lab Techniques; Equipment Operation; Sample Analysis; Safety Protocols,Udemy: Radiology Technician; Coursera: Medical Laboratory; edX: Health Technology
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,Udemy: Rules and Regulations; Coursera: Sports Officiating; YouTube: Referee Training
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; Data Analysis; EdTech Tools,edX: Educational Technology; Coursera: EdTech Tools; Udemy: Learning Management Systems
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; Udemy: Recruitment
+Sports,Sports Analyst,Data Analyst,Data Analysis; Communication; Game Analysis,edX: Sports Management; Udemy: Data Analysis; Coursera: Sports Analytics
+Marketing,Influencer,Content Creator,Audience Engagement; Content Creation; Social Media,Instagram for Business; Udemy: Social Media Marketing; YouTube Creator Academy
+Healthcare,Therapist,Speech Therapist,Communication; Patient Care; Therapeutic Techniques; Rehabilitation,edX: Rehabilitation Sciences; Udemy: Speech Therapy
+Education,Education Technologist,Learning Management System Admin,EdTech Tools; Learning Management Systems; Data Analysis,Udemy: Learning Management Systems; Coursera: EdTech Tools; edX: Educational Technology
+Sports,Sports Official,Referee,Fair Play; Rule Enforcement; Communication,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Finance,Trader,Forex Trader,Market Analysis; Risk Management; Trading Platforms,Investopedia: Stock Market; Udemy: Forex Trading; Coursera: Trading Basics
+IT,AI Engineer,Deep Learning Engineer,Computer Vision; Neural Networks; Python; TensorFlow; PyTorch; Deep Learning,edX: Artificial Intelligence; Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone
+Finance,Financial Planner,Wealth Manager,Portfolio Management; Investment Strategies; Retirement Planning,Coursera: Retirement Planning; edX: Portfolio Management
+Healthcare,Medical Technician,Lab Technician,Lab Techniques; Sample Analysis; Safety Protocols; Equipment Operation,Coursera: Medical Laboratory; Udemy: Radiology Technician; edX: Health Technology
+Healthcare,Medical Technician,Surgical Technician,Safety Protocols; Sample Analysis; Equipment Operation; Lab Techniques,Udemy: Radiology Technician; edX: Health Technology
+Marketing,Digital Marketer,Content Marketer,Social Media; SEO; Google Analytics; Content Marketing,Coursera: Digital Marketing; Udemy: SEO Training; Google Digital Garage
+Finance,Trader,Forex Trader,Market Analysis; Trading Platforms; Risk Management,Coursera: Trading Basics; Udemy: Forex Trading
+Marketing,Market Research Analyst,Data Analyst,Reporting; Survey Design; Data Analysis,Udemy: Survey Design; edX: Consumer Behavior; Coursera: Market Research
+Marketing,Influencer,Content Creator,Audience Engagement; Social Media; Content Creation,Udemy: Social Media Marketing; Instagram for Business; YouTube Creator Academy
+Marketing,Public Relations Specialist,Media Relations,Media Relations; Communication; Crisis Management,Coursera: PR Basics; Udemy: Crisis Management; LinkedIn Learning: Media Relations
+Sports,Coach,Assistant Coach,Strategy; Training; Motivation,Udemy: Sports Strategy; Coursera: Coaching Skills; YouTube: Motivation Techniques
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Brand Strategy; Communication,LinkedIn Learning: Communication; Coursera: Brand Strategy; Udemy: Marketing
+Business,HR Specialist,Recruitment Specialist,Compliance; Employee Relations; Recruitment,LinkedIn Learning: Employee Relations; Udemy: Recruitment; Coursera: HR Management
+Sports,Athlete,Amateur Athlete,Teamwork; Discipline; Physical Fitness,Coursera: Sports Science; Udemy: Physical Training; YouTube: Fitness Motivation
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,Coursera: Brand Strategy; LinkedIn Learning: Communication
+Healthcare,Doctor,Pediatrician,Medical Knowledge; Patient Care; Emergency Response; Diagnosis; Communication,Medscape: Clinical Updates; Khan Academy: Health & Medicine
+Sports,Sports Official,Umpire,Rule Enforcement; Communication; Fair Play,YouTube: Referee Training; Coursera: Sports Officiating
+Creative,Animator,2D Animator,Storytelling; Creativity; Animation Software,Coursera: Animation Basics; Udemy: 3D Animation; edX: Digital Media
+Trades,Welder,Structural Welder,Blueprint Reading; Welding Techniques; Safety,edX: Welding Safety; Udemy: Blueprint Reading; Coursera: Welding Techniques
+Finance,Accountant,Forensic Accountant,Auditing; Tax Preparation; Accounting Software; Bookkeeping,edX: Financial Accounting; Coursera: Accounting Basics; Udemy: Tax Preparation
+Finance,Auditor,Internal Auditor,Compliance; Internal Controls; Risk Assessment; Report Writing,edX: Financial Auditing; Coursera: Auditing
+Finance,Auditor,External Auditor,Compliance; Risk Assessment; Internal Controls; Report Writing,Udemy: Internal Controls; edX: Financial Auditing; Coursera: Auditing
+Sports,Fitness Trainer,Personal Trainer,Nutrition; Personal Training; Fitness Planning,YouTube: Workout Plans; Udemy: Nutrition; Coursera: Personal Training
+Marketing,Influencer,Content Creator,Audience Engagement; Content Creation; Social Media,YouTube Creator Academy; Instagram for Business
+Creative,Graphic Designer,Web Designer,Adobe Photoshop; Branding; Creativity; Adobe Illustrator,Udemy: Adobe Photoshop; LinkedIn Learning: Branding; Coursera: Graphic Design
+Trades,Plumber,Commercial Plumber,Pipefitting; Blueprint Reading; Repair,Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Education,Professor,Full Professor,Teaching; Research; Publication; Academic Writing,Coursera: Academic Writing; edX: Higher Education; Udemy: Research Methods
+Finance,Financial Analyst,Investment Analyst,Accounting; Financial Modeling; Data Analysis; Risk Management,edX: Investment Management; Coursera: Financial Markets
+Trades,Welder,Pipe Welder,Blueprint Reading; Welding Techniques; Safety,Udemy: Blueprint Reading; Coursera: Welding Techniques
+Education,Education Technologist,EdTech Specialist,Data Analysis; Learning Management Systems; EdTech Tools,edX: Educational Technology; Coursera: EdTech Tools
+Business,Consultant,Strategy Consultant,Industry Knowledge; Problem Solving; Communication,LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Business,HR Specialist,Recruitment Specialist,Recruitment; Employee Relations; Compliance,LinkedIn Learning: Employee Relations; Coursera: HR Management
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,edX: Electrical Safety; Udemy: Residential Wiring
+Education,Education Technologist,Learning Management System Admin,Data Analysis; Learning Management Systems; EdTech Tools,Udemy: Learning Management Systems; edX: Educational Technology; Coursera: EdTech Tools
+Education,Education Technologist,EdTech Specialist,Data Analysis; Learning Management Systems; EdTech Tools,edX: Educational Technology; Udemy: Learning Management Systems
+Creative,Video Editor,Film Editor,Storytelling; Graphic Design; Editing Software,Coursera: Video Editing; Udemy: Film Editing; YouTube: Video Tutorials
+Finance,Trader,Forex Trader,Market Analysis; Trading Platforms; Risk Management,Investopedia: Stock Market; Udemy: Forex Trading
+Sports,Sports Analyst,Data Analyst,Data Analysis; Game Analysis; Communication,Coursera: Sports Analytics; Udemy: Data Analysis; edX: Sports Management
+Marketing,Influencer,Content Creator,Social Media; Audience Engagement; Content Creation,Instagram for Business; Udemy: Social Media Marketing
+Marketing,Influencer,Content Creator,Content Creation; Social Media; Audience Engagement,Udemy: Social Media Marketing; Instagram for Business
+Marketing,Digital Marketer,SEO Specialist,SEO; Google Analytics; Social Media; Content Marketing,Coursera: Digital Marketing; Google Digital Garage; Udemy: SEO Training
+Finance,Trader,Stock Trader,Trading Platforms; Risk Management; Market Analysis,Investopedia: Stock Market; Udemy: Forex Trading; Coursera: Trading Basics
+Marketing,Public Relations Specialist,Media Relations,Communication; Media Relations; Crisis Management,LinkedIn Learning: Media Relations; Udemy: Crisis Management
+Creative,Graphic Designer,UX/UI Designer,Adobe Illustrator; Branding; Creativity; Adobe Photoshop,Udemy: Adobe Photoshop; LinkedIn Learning: Branding; Coursera: Graphic Design
+Marketing,Digital Marketer,Social Media Manager,SEO; Google Analytics; Social Media; Content Marketing,Coursera: Digital Marketing; Google Digital Garage; Udemy: SEO Training
+IT,Cybersecurity,Ethical Hacker,Forensics; Ethical Hacking; Firewall Management; Network Security; Incident Response; Risk Assessment,Cybrary: Cybersecurity Fundamentals; Coursera: IBM Cybersecurity Analyst
+Business,Entrepreneur,Small Business Owner,Fundraising; Business Strategy; Leadership,Udemy: Startup Strategies; Coursera: Entrepreneurship; edX: Business Management
+Trades,Carpenter,Rough Carpenter,Blueprint Reading; Measuring; Woodworking,Udemy: Woodworking; Coursera: Carpentry Skills
+IT,Blockchain,Smart Contract Developer,Solidity; Consensus Algorithms; Decentralized Apps; Smart Contracts; Cryptography,Udemy: Ethereum and Solidity; Coursera: Blockchain Basics; edX: Blockchain for Business
+Creative,Photographer,Portrait Photographer,Lighting; Camera Operation; Editing,Udemy: Lighting Techniques; YouTube: Photography Tips; Coursera: Photography
+Creative,Writer,Content Writer,Editing; SEO; Research; Writing,edX: Technical Writing; Udemy: Content Writing
+Healthcare,Doctor,General Practitioner,Diagnosis; Surgery; Patient Care; Emergency Response; Communication; Medical Knowledge,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization
+IT,AI Engineer,Deep Learning Engineer,PyTorch; Python; TensorFlow; Computer Vision; Deep Learning; Neural Networks,Coursera: AI For Everyone; edX: Artificial Intelligence
+Business,HR Specialist,Employee Relations Specialist,Compliance; Recruitment; Employee Relations,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Education,Counselor,Career Counselor,Problem Solving; Advising; Active Listening; Empathy,Udemy: Career Counseling; edX: Psychology
+IT,Cloud Computing,Cloud Architect,Kubernetes; Azure; Docker; Terraform; CI/CD; AWS,Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect
+Sports,Sports Official,Umpire,Fair Play; Rule Enforcement; Communication,Coursera: Sports Officiating; Udemy: Rules and Regulations
+Education,Counselor,Career Counselor,Empathy; Advising; Active Listening; Problem Solving,edX: Psychology; Udemy: Career Counseling
+Healthcare,Pharmacist,Clinical Pharmacist,Pharmacology; Prescription Management; Regulatory Knowledge; Drug Interaction,Coursera: Drug Commercialization; edX: Pharmacy Practice; Udemy: Pharmacology
+Healthcare,Therapist,Physical Therapist,Communication; Patient Care; Rehabilitation; Therapeutic Techniques,Udemy: Speech Therapy; Coursera: Physical Therapy
+Trades,Plumber,Residential Plumber,Pipefitting; Repair; Blueprint Reading,YouTube: Plumbing Tips; Coursera: Plumbing Basics; Udemy: Pipefitting
+Finance,Auditor,External Auditor,Risk Assessment; Internal Controls; Compliance; Report Writing,Coursera: Auditing; Udemy: Internal Controls
+Trades,Carpenter,Finish Carpenter,Blueprint Reading; Woodworking; Measuring,Udemy: Woodworking; YouTube: Carpentry Tutorials
+Healthcare,Doctor,General Practitioner,Medical Knowledge; Diagnosis; Communication; Patient Care; Emergency Response; Surgery,Coursera: Anatomy Specialization; Khan Academy: Health & Medicine
+Business,Business Analyst,Process Analyst,Stakeholder Management; Requirement Gathering; Process Improvement,Udemy: Process Improvement; edX: Systems Analysis
+IT,Cloud Computing,Cloud Architect,CI/CD; Kubernetes; Terraform; Docker; Azure,Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Creative,Writer,Technical Writer,Writing; Editing; Research; SEO,Coursera: Writing Skills; edX: Technical Writing
+Finance,Financial Planner,Retirement Planner,Investment Strategies; Retirement Planning; Portfolio Management,edX: Portfolio Management; Udemy: Wealth Management
+Healthcare,Medical Technician,Lab Technician,Safety Protocols; Lab Techniques; Sample Analysis; Equipment Operation,edX: Health Technology; Udemy: Radiology Technician; Coursera: Medical Laboratory
+IT,AI Engineer,Computer Vision Engineer,Neural Networks; PyTorch; TensorFlow; Deep Learning; Python; Computer Vision,edX: Artificial Intelligence; Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+IT,Cybersecurity,Ethical Hacker,Firewall Management; Network Security; Incident Response; Risk Assessment; Forensics,Coursera: IBM Cybersecurity Analyst; Udemy: Ethical Hacking; Cybrary: Cybersecurity Fundamentals
+Healthcare,Doctor,General Practitioner,Patient Care; Surgery; Medical Knowledge; Diagnosis; Emergency Response,Medscape: Clinical Updates; Khan Academy: Health & Medicine; Coursera: Anatomy Specialization
+Healthcare,Doctor,Pediatrician,Communication; Diagnosis; Surgery; Patient Care; Medical Knowledge; Emergency Response,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization; Medscape: Clinical Updates
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; Udemy: Recruitment; LinkedIn Learning: Employee Relations
+Healthcare,Nurse,Nurse Practitioner,Medication Administration; Patient Care; BLS; Monitoring; Compassion,Coursera: Nursing Fundamentals; Udemy: Nursing Skills
+Business,Entrepreneur,Tech Startup Founder,Leadership; Business Strategy; Fundraising,Udemy: Startup Strategies; Coursera: Entrepreneurship; edX: Business Management
+Marketing,Public Relations Specialist,Crisis Management,Communication; Media Relations; Crisis Management,Coursera: PR Basics; Udemy: Crisis Management
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Employee Relations; Compliance,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Education,Teacher,Special Education Teacher,Curriculum Development; Lesson Planning; Student Assessment; Classroom Management,Udemy: Classroom Management; Coursera: Teaching Strategies; edX: Education
+Trades,Electrician,Commercial Electrician,Safety Standards; Troubleshooting; Wiring,edX: Electrical Safety; Udemy: Residential Wiring
+Trades,Plumber,Commercial Plumber,Pipefitting; Repair; Blueprint Reading,Coursera: Plumbing Basics; YouTube: Plumbing Tips
+IT,AI Engineer,Deep Learning Engineer,PyTorch; Python; TensorFlow; Computer Vision,Udacity: Deep Learning Nanodegree; edX: Artificial Intelligence
+Education,Instructional Designer,E-learning Designer,Assessment Design; E-learning Tools; Storyboarding,edX: Curriculum Development; Coursera: E-learning Design; Udemy: Instructional Design
+Education,Instructional Designer,E-learning Designer,Storyboarding; Assessment Design; E-learning Tools,edX: Curriculum Development; Coursera: E-learning Design; Udemy: Instructional Design
+Creative,Photographer,Portrait Photographer,Lighting; Camera Operation; Editing,Udemy: Lighting Techniques; Coursera: Photography; YouTube: Photography Tips
+Marketing,Brand Manager,Product Brand Manager,Communication; Marketing; Brand Strategy,Udemy: Marketing; LinkedIn Learning: Communication; Coursera: Brand Strategy
+IT,Blockchain,Blockchain Developer,Solidity; Smart Contracts; Decentralized Apps; Cryptography; Consensus Algorithms,Udemy: Ethereum and Solidity; edX: Blockchain for Business
+Sports,Athlete,Professional Athlete,Teamwork; Physical Fitness; Discipline,Udemy: Physical Training; YouTube: Fitness Motivation; Coursera: Sports Science
+Healthcare,Nurse,Nurse Anesthetist,Patient Care; BLS; Compassion; Monitoring; Medication Administration,edX: Patient Care; Udemy: Nursing Skills
+Marketing,Digital Marketer,Content Marketer,SEO; Content Marketing; Social Media; Google Analytics,Udemy: SEO Training; Google Digital Garage
+Business,Business Analyst,Systems Analyst,Stakeholder Management; Process Improvement; Requirement Gathering,Coursera: Business Analysis; edX: Systems Analysis; Udemy: Process Improvement
+Creative,Photographer,Event Photographer,Editing; Camera Operation; Lighting,Coursera: Photography; Udemy: Lighting Techniques
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Brand Strategy; Communication,Udemy: Marketing; LinkedIn Learning: Communication
+Finance,Accountant,Management Accountant,Tax Preparation; Accounting Software; Auditing; Bookkeeping,Udemy: Tax Preparation; edX: Financial Accounting; Coursera: Accounting Basics
+IT,Cybersecurity,Security Engineer,Ethical Hacking; Firewall Management; Forensics; Incident Response,Udemy: Ethical Hacking; Cybrary: Cybersecurity Fundamentals
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; Data Analysis; EdTech Tools,edX: Educational Technology; Udemy: Learning Management Systems
+Business,Project Manager,Agile Project Manager,Risk Management; Team Leadership; Project Planning,edX: Risk Management; Coursera: Project Management; Udemy: Agile Methodologies
+Business,Entrepreneur,Small Business Owner,Leadership; Business Strategy; Fundraising,Coursera: Entrepreneurship; Udemy: Startup Strategies; edX: Business Management
+IT,Cybersecurity,Ethical Hacker,Ethical Hacking; Network Security; Risk Assessment; Firewall Management; Incident Response; Forensics,Udemy: Ethical Hacking; Cybrary: Cybersecurity Fundamentals; Coursera: IBM Cybersecurity Analyst
+IT,AI Engineer,Deep Learning Engineer,TensorFlow; Computer Vision; Deep Learning; Python; Neural Networks; PyTorch,edX: Artificial Intelligence; Coursera: AI For Everyone
+Sports,Sports Official,Umpire,Communication; Fair Play; Rule Enforcement,Coursera: Sports Officiating; YouTube: Referee Training
+Trades,HVAC Technician,Installation Technician,Troubleshooting; Installation; Maintenance,Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Education,Instructional Designer,Curriculum Developer,E-learning Tools; Storyboarding; Assessment Design,Udemy: Instructional Design; Coursera: E-learning Design
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,YouTube: Photography Tips; Udemy: Lighting Techniques
+Creative,Animator,3D Animator,Creativity; Storytelling; Animation Software,Coursera: Animation Basics; edX: Digital Media; Udemy: 3D Animation
+Creative,Photographer,Event Photographer,Camera Operation; Editing; Lighting,YouTube: Photography Tips; Udemy: Lighting Techniques
+Education,Instructional Designer,E-learning Designer,E-learning Tools; Assessment Design; Storyboarding,Udemy: Instructional Design; Coursera: E-learning Design; edX: Curriculum Development
+Healthcare,Therapist,Physical Therapist,Rehabilitation; Therapeutic Techniques; Patient Care; Communication,edX: Rehabilitation Sciences; Udemy: Speech Therapy; Coursera: Physical Therapy
+Creative,Video Editor,YouTube Content Editor,Editing Software; Storytelling; Graphic Design,YouTube: Video Tutorials; Udemy: Film Editing
+Creative,Animator,3D Animator,Storytelling; Creativity; Animation Software,edX: Digital Media; Coursera: Animation Basics; Udemy: 3D Animation
+Marketing,Influencer,Social Media Influencer,Audience Engagement; Content Creation; Social Media,YouTube Creator Academy; Instagram for Business
+Marketing,Public Relations Specialist,Media Relations,Media Relations; Crisis Management; Communication,Coursera: PR Basics; LinkedIn Learning: Media Relations
+Finance,Financial Analyst,Investment Analyst,Risk Management; Financial Modeling; Accounting; Excel,Udemy: Excel for Finance; Coursera: Financial Markets; edX: Investment Management
+Marketing,Market Research Analyst,Data Analyst,Data Analysis; Reporting; Survey Design,edX: Consumer Behavior; Coursera: Market Research; Udemy: Survey Design
+Trades,Plumber,Commercial Plumber,Repair; Blueprint Reading; Pipefitting,YouTube: Plumbing Tips; Coursera: Plumbing Basics
+Marketing,Digital Marketer,Content Marketer,SEO; Content Marketing; Social Media; Google Analytics,Google Digital Garage; Coursera: Digital Marketing
+IT,Cybersecurity,Security Engineer,Forensics; Ethical Hacking; Firewall Management; Risk Assessment,Cybrary: Cybersecurity Fundamentals; Udemy: Ethical Hacking
+Finance,Auditor,External Auditor,Report Writing; Risk Assessment; Internal Controls; Compliance,Udemy: Internal Controls; edX: Financial Auditing
+Creative,Video Editor,Film Editor,Graphic Design; Editing Software; Storytelling,Coursera: Video Editing; YouTube: Video Tutorials; Udemy: Film Editing
+Finance,Financial Analyst,Investment Analyst,Risk Management; Accounting; Financial Modeling; Excel; Data Analysis,Coursera: Financial Markets; Udemy: Excel for Finance
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; Data Analysis; EdTech Tools,edX: Educational Technology; Udemy: Learning Management Systems
+Business,Entrepreneur,Small Business Owner,Fundraising; Business Strategy; Leadership,Coursera: Entrepreneurship; edX: Business Management
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Healthcare,Therapist,Occupational Therapist,Therapeutic Techniques; Rehabilitation; Patient Care; Communication,Udemy: Speech Therapy; edX: Rehabilitation Sciences
+Education,Instructional Designer,E-learning Designer,E-learning Tools; Assessment Design; Storyboarding,Coursera: E-learning Design; edX: Curriculum Development; Udemy: Instructional Design
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Sample Analysis; Equipment Operation; Lab Techniques,Coursera: Medical Laboratory; Udemy: Radiology Technician
+IT,Data Scientist,AI Engineer,Big Data; Statistics; Machine Learning; Python,Coursera: Data Science Specialization; edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Trades,Plumber,Residential Plumber,Pipefitting; Blueprint Reading; Repair,Udemy: Pipefitting; YouTube: Plumbing Tips
+Finance,Accountant,Tax Accountant,Tax Preparation; Accounting Software; Auditing; Bookkeeping,edX: Financial Accounting; Coursera: Accounting Basics
+Healthcare,Doctor,Surgeon,Diagnosis; Patient Care; Emergency Response; Surgery; Medical Knowledge; Communication,Khan Academy: Health & Medicine; Medscape: Clinical Updates
+Trades,Electrician,Residential Electrician,Troubleshooting; Wiring; Safety Standards,Udemy: Residential Wiring; Coursera: Electrical Fundamentals
+Creative,Video Editor,Film Editor,Storytelling; Graphic Design; Editing Software,YouTube: Video Tutorials; Coursera: Video Editing
+Trades,Mechanic,Auto Mechanic,Diagnostics; Auto Repair; Tool Use,Udemy: Diagnostic Tools; Coursera: Auto Repair; YouTube: Mechanic Tips
+Creative,Video Editor,Film Editor,Editing Software; Graphic Design; Storytelling,YouTube: Video Tutorials; Udemy: Film Editing; Coursera: Video Editing
+Finance,Trader,Forex Trader,Risk Management; Trading Platforms; Market Analysis,Coursera: Trading Basics; Investopedia: Stock Market
+Education,Instructional Designer,Curriculum Developer,Storyboarding; Assessment Design; E-learning Tools,Udemy: Instructional Design; Coursera: E-learning Design; edX: Curriculum Development
+Marketing,Digital Marketer,SEO Specialist,Social Media; Content Marketing; Google Analytics; SEO,Coursera: Digital Marketing; Udemy: SEO Training; Google Digital Garage
+Education,Counselor,Academic Counselor,Problem Solving; Advising; Active Listening; Empathy,Udemy: Career Counseling; Coursera: Counseling Skills; edX: Psychology
+Finance,Financial Analyst,Investment Analyst,Accounting; Data Analysis; Excel; Financial Modeling; Risk Management,Coursera: Financial Markets; edX: Investment Management; Udemy: Excel for Finance
+Education,Professor,Associate Professor,Academic Writing; Publication; Research; Teaching,Udemy: Research Methods; Coursera: Academic Writing; edX: Higher Education
+Sports,Coach,Head Coach,Motivation; Training; Strategy,Udemy: Sports Strategy; YouTube: Motivation Techniques
+Marketing,Brand Manager,Corporate Brand Manager,Communication; Marketing; Brand Strategy,Udemy: Marketing; Coursera: Brand Strategy
+IT,Data Scientist,NLP Specialist,Machine Learning; Data Wrangling; Python; Big Data; Statistics; Data Visualization,Udacity: Machine Learning Engineer Nanodegree; edX: Data Science MicroMasters; Coursera: Data Science Specialization
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,Udemy: Rules and Regulations; YouTube: Referee Training
+Finance,Trader,Forex Trader,Risk Management; Market Analysis; Trading Platforms,Udemy: Forex Trading; Investopedia: Stock Market
+Finance,Auditor,External Auditor,Report Writing; Compliance; Internal Controls; Risk Assessment,edX: Financial Auditing; Udemy: Internal Controls
+Business,Entrepreneur,Tech Startup Founder,Leadership; Fundraising; Business Strategy,edX: Business Management; Udemy: Startup Strategies; Coursera: Entrepreneurship
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,Coursera: Market Research; Udemy: Survey Design
+IT,Cloud Computing,Site Reliability Engineer,CI/CD; Azure; Docker; Terraform; AWS,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Finance,Auditor,Internal Auditor,Compliance; Risk Assessment; Internal Controls; Report Writing,Udemy: Internal Controls; Coursera: Auditing
+IT,Cybersecurity,Security Engineer,Firewall Management; Network Security; Risk Assessment; Incident Response; Ethical Hacking,Coursera: IBM Cybersecurity Analyst; Cybrary: Cybersecurity Fundamentals
+Finance,Trader,Stock Trader,Market Analysis; Trading Platforms; Risk Management,Coursera: Trading Basics; Udemy: Forex Trading
+Creative,Animator,2D Animator,Storytelling; Animation Software; Creativity,edX: Digital Media; Udemy: 3D Animation
+Finance,Accountant,Tax Accountant,Auditing; Tax Preparation; Bookkeeping; Accounting Software,Coursera: Accounting Basics; Udemy: Tax Preparation; edX: Financial Accounting
+Creative,Animator,3D Animator,Animation Software; Creativity; Storytelling,Udemy: 3D Animation; edX: Digital Media; Coursera: Animation Basics
+IT,Blockchain,Blockchain Developer,Solidity; Decentralized Apps; Consensus Algorithms; Cryptography,edX: Blockchain for Business; Udemy: Ethereum and Solidity
+Sports,Fitness Trainer,Personal Trainer,Personal Training; Nutrition; Fitness Planning,Coursera: Personal Training; Udemy: Nutrition
+Business,Entrepreneur,Tech Startup Founder,Business Strategy; Fundraising; Leadership,Udemy: Startup Strategies; edX: Business Management
+Marketing,Digital Marketer,Content Marketer,Social Media; SEO; Content Marketing; Google Analytics,Google Digital Garage; Coursera: Digital Marketing
+Trades,Electrician,Commercial Electrician,Safety Standards; Wiring; Troubleshooting,edX: Electrical Safety; Udemy: Residential Wiring
+Marketing,Public Relations Specialist,Media Relations,Communication; Media Relations; Crisis Management,LinkedIn Learning: Media Relations; Coursera: PR Basics
+Business,Business Analyst,Systems Analyst,Process Improvement; Stakeholder Management; Requirement Gathering,edX: Systems Analysis; Coursera: Business Analysis; Udemy: Process Improvement
+Business,Consultant,Management Consultant,Communication; Industry Knowledge; Problem Solving,Coursera: Consulting Fundamentals; LinkedIn Learning: Industry Insights
+Education,Teacher,Special Education Teacher,Classroom Management; Student Assessment; Curriculum Development; Lesson Planning,edX: Education; Coursera: Teaching Strategies
+Sports,Fitness Trainer,Personal Trainer,Personal Training; Fitness Planning; Nutrition,Udemy: Nutrition; YouTube: Workout Plans
+Trades,Carpenter,Rough Carpenter,Measuring; Blueprint Reading; Woodworking,YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+Sports,Fitness Trainer,Personal Trainer,Personal Training; Fitness Planning; Nutrition,YouTube: Workout Plans; Udemy: Nutrition
+Sports,Sports Official,Umpire,Fair Play; Communication; Rule Enforcement,YouTube: Referee Training; Coursera: Sports Officiating
+Education,Counselor,Academic Counselor,Problem Solving; Empathy; Active Listening; Advising,edX: Psychology; Coursera: Counseling Skills; Udemy: Career Counseling
+IT,Blockchain,Blockchain Developer,Consensus Algorithms; Decentralized Apps; Smart Contracts; Cryptography,Udemy: Ethereum and Solidity; Coursera: Blockchain Basics
+Trades,Welder,Structural Welder,Blueprint Reading; Safety; Welding Techniques,Udemy: Blueprint Reading; Coursera: Welding Techniques; edX: Welding Safety
+Trades,Carpenter,Finish Carpenter,Woodworking; Blueprint Reading; Measuring,Udemy: Woodworking; Coursera: Carpentry Skills
+IT,Blockchain,Smart Contract Developer,Consensus Algorithms; Decentralized Apps; Solidity; Cryptography,Coursera: Blockchain Basics; edX: Blockchain for Business; Udemy: Ethereum and Solidity
+Business,HR Specialist,Employee Relations Specialist,Employee Relations; Recruitment; Compliance,Udemy: Recruitment; LinkedIn Learning: Employee Relations; Coursera: HR Management
+Business,Project Manager,Agile Project Manager,Team Leadership; Risk Management; Project Planning,Coursera: Project Management; edX: Risk Management
+Education,Instructional Designer,Curriculum Developer,Storyboarding; E-learning Tools; Assessment Design,Coursera: E-learning Design; edX: Curriculum Development; Udemy: Instructional Design
+Education,Teacher,Special Education Teacher,Curriculum Development; Student Assessment; Classroom Management; Lesson Planning,Udemy: Classroom Management; Coursera: Teaching Strategies
+Marketing,Digital Marketer,SEO Specialist,Content Marketing; Social Media; SEO; Google Analytics,Coursera: Digital Marketing; Udemy: SEO Training
+Education,Instructional Designer,Curriculum Developer,E-learning Tools; Assessment Design; Storyboarding,Coursera: E-learning Design; edX: Curriculum Development
+Trades,Carpenter,Rough Carpenter,Woodworking; Blueprint Reading; Measuring,Coursera: Carpentry Skills; YouTube: Carpentry Tutorials
+Healthcare,Doctor,Surgeon,Patient Care; Surgery; Emergency Response; Communication; Medical Knowledge; Diagnosis,Medscape: Clinical Updates; Coursera: Anatomy Specialization; Khan Academy: Health & Medicine
+Trades,Welder,Structural Welder,Welding Techniques; Safety; Blueprint Reading,Coursera: Welding Techniques; edX: Welding Safety; Udemy: Blueprint Reading
+Trades,Welder,Pipe Welder,Safety; Welding Techniques; Blueprint Reading,Udemy: Blueprint Reading; edX: Welding Safety
+Marketing,Digital Marketer,PPC Specialist,Content Marketing; SEO; Social Media; Google Analytics,Google Digital Garage; Udemy: SEO Training; Coursera: Digital Marketing
+Healthcare,Medical Technician,Lab Technician,Sample Analysis; Lab Techniques; Equipment Operation; Safety Protocols,edX: Health Technology; Udemy: Radiology Technician; Coursera: Medical Laboratory
+Sports,Sports Official,Umpire,Fair Play; Rule Enforcement; Communication,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Creative,Animator,2D Animator,Animation Software; Storytelling; Creativity,edX: Digital Media; Coursera: Animation Basics
+Business,HR Specialist,Recruitment Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; LinkedIn Learning: Employee Relations
+Education,Counselor,Career Counselor,Empathy; Problem Solving; Active Listening; Advising,edX: Psychology; Coursera: Counseling Skills
+Finance,Trader,Forex Trader,Risk Management; Trading Platforms; Market Analysis,Udemy: Forex Trading; Investopedia: Stock Market
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Communication; Brand Strategy,Udemy: Marketing; LinkedIn Learning: Communication
+Healthcare,Pharmacist,Retail Pharmacist,Drug Interaction; Prescription Management; Regulatory Knowledge; Pharmacology,Coursera: Drug Commercialization; edX: Pharmacy Practice; Udemy: Pharmacology
+Finance,Trader,Stock Trader,Risk Management; Market Analysis; Trading Platforms,Investopedia: Stock Market; Coursera: Trading Basics; Udemy: Forex Trading
+Business,Consultant,Strategy Consultant,Communication; Industry Knowledge; Problem Solving,Udemy: Problem Solving; LinkedIn Learning: Industry Insights
+IT,Software Developer,DevOps Engineer,API Design; Debugging; Agile Methodologies; Version Control; Problem Solving; Programming,Udemy: The Complete Web Developer Bootcamp; FreeCodeCamp: Responsive Web Design; Coursera: Python for Everybody
+Creative,Writer,Copywriter,Editing; Research; Writing; SEO,Udemy: Content Writing; edX: Technical Writing
+Business,Business Analyst,Process Analyst,Stakeholder Management; Requirement Gathering; Process Improvement,edX: Systems Analysis; Coursera: Business Analysis; Udemy: Process Improvement
+Creative,Graphic Designer,Web Designer,Adobe Illustrator; Branding; Adobe Photoshop; Creativity,Coursera: Graphic Design; LinkedIn Learning: Branding; Udemy: Adobe Photoshop
+Marketing,Public Relations Specialist,Crisis Management,Crisis Management; Media Relations; Communication,Udemy: Crisis Management; Coursera: PR Basics; LinkedIn Learning: Media Relations
+IT,Cloud Computing,Cloud Architect,Docker; AWS; Kubernetes; CI/CD,Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Education,Teacher,Elementary Teacher,Lesson Planning; Student Assessment; Curriculum Development; Classroom Management,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+IT,Cybersecurity,Security Engineer,Risk Assessment; Firewall Management; Incident Response; Network Security; Ethical Hacking; Forensics,Cybrary: Cybersecurity Fundamentals; Coursera: IBM Cybersecurity Analyst; Udemy: Ethical Hacking
+Education,Counselor,Career Counselor,Active Listening; Problem Solving; Empathy; Advising,Udemy: Career Counseling; edX: Psychology; Coursera: Counseling Skills
+Creative,Animator,2D Animator,Creativity; Storytelling; Animation Software,Coursera: Animation Basics; edX: Digital Media
+Trades,Mechanic,Auto Mechanic,Tool Use; Auto Repair; Diagnostics,YouTube: Mechanic Tips; Coursera: Auto Repair; Udemy: Diagnostic Tools
+IT,Software Developer,Frontend Developer,Problem Solving; Debugging; Agile Methodologies; API Design,FreeCodeCamp: Responsive Web Design; Coursera: Python for Everybody
+Creative,Animator,3D Animator,Storytelling; Animation Software; Creativity,edX: Digital Media; Udemy: 3D Animation
+Business,Consultant,Management Consultant,Industry Knowledge; Communication; Problem Solving,Coursera: Consulting Fundamentals; Udemy: Problem Solving
+Education,Counselor,Career Counselor,Active Listening; Problem Solving; Advising; Empathy,edX: Psychology; Udemy: Career Counseling; Coursera: Counseling Skills
+Sports,Sports Analyst,Game Analyst,Communication; Data Analysis; Game Analysis,Coursera: Sports Analytics; Udemy: Data Analysis
+Trades,Welder,Pipe Welder,Welding Techniques; Blueprint Reading; Safety,Udemy: Blueprint Reading; Coursera: Welding Techniques; edX: Welding Safety
+Finance,Financial Planner,Wealth Manager,Portfolio Management; Investment Strategies; Retirement Planning,Coursera: Retirement Planning; Udemy: Wealth Management; edX: Portfolio Management
+Business,Entrepreneur,Social Entrepreneur,Leadership; Fundraising; Business Strategy,Udemy: Startup Strategies; Coursera: Entrepreneurship; edX: Business Management
+Trades,Carpenter,Finish Carpenter,Woodworking; Blueprint Reading; Measuring,Udemy: Woodworking; YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+IT,AI Engineer,Deep Learning Engineer,PyTorch; Deep Learning; Python; TensorFlow; Computer Vision; Neural Networks,Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+Finance,Trader,Stock Trader,Market Analysis; Risk Management; Trading Platforms,Coursera: Trading Basics; Udemy: Forex Trading; Investopedia: Stock Market
+Sports,Sports Official,Referee,Rule Enforcement; Communication; Fair Play,Udemy: Rules and Regulations; Coursera: Sports Officiating; YouTube: Referee Training
+Sports,Sports Official,Referee,Fair Play; Rule Enforcement; Communication,YouTube: Referee Training; Coursera: Sports Officiating; Udemy: Rules and Regulations
+Education,Instructional Designer,E-learning Designer,Storyboarding; E-learning Tools; Assessment Design,Udemy: Instructional Design; Coursera: E-learning Design
+Sports,Sports Analyst,Data Analyst,Game Analysis; Communication; Data Analysis,Udemy: Data Analysis; edX: Sports Management; Coursera: Sports Analytics
+Creative,Photographer,Event Photographer,Lighting; Camera Operation; Editing,Coursera: Photography; YouTube: Photography Tips
+Sports,Sports Official,Umpire,Fair Play; Rule Enforcement; Communication,YouTube: Referee Training; Coursera: Sports Officiating
+Healthcare,Therapist,Speech Therapist,Rehabilitation; Communication; Patient Care; Therapeutic Techniques,Udemy: Speech Therapy; edX: Rehabilitation Sciences; Coursera: Physical Therapy
+Healthcare,Pharmacist,Clinical Pharmacist,Drug Interaction; Prescription Management; Regulatory Knowledge; Pharmacology,Udemy: Pharmacology; edX: Pharmacy Practice; Coursera: Drug Commercialization
+Creative,Graphic Designer,Web Designer,Branding; Adobe Illustrator; Creativity; Adobe Photoshop,Coursera: Graphic Design; LinkedIn Learning: Branding; Udemy: Adobe Photoshop
+Marketing,Market Research Analyst,Data Analyst,Data Analysis; Survey Design; Reporting,Udemy: Survey Design; edX: Consumer Behavior; Coursera: Market Research
+Creative,Graphic Designer,Brand Designer,Branding; Creativity; Adobe Illustrator; Adobe Photoshop,LinkedIn Learning: Branding; Coursera: Graphic Design
+Education,Counselor,Career Counselor,Advising; Empathy; Active Listening; Problem Solving,edX: Psychology; Udemy: Career Counseling
+Creative,Animator,3D Animator,Animation Software; Creativity; Storytelling,Coursera: Animation Basics; Udemy: 3D Animation
+Sports,Sports Analyst,Data Analyst,Communication; Game Analysis; Data Analysis,edX: Sports Management; Coursera: Sports Analytics
+IT,Cloud Computing,Cloud Engineer,CI/CD; Azure; Terraform; Docker,Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics; AWS Training: Solutions Architect
+Education,Education Technologist,EdTech Specialist,EdTech Tools; Data Analysis; Learning Management Systems,edX: Educational Technology; Coursera: EdTech Tools; Udemy: Learning Management Systems
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,Udemy: Marketing; LinkedIn Learning: Communication
+Sports,Sports Analyst,Game Analyst,Communication; Game Analysis; Data Analysis,Coursera: Sports Analytics; edX: Sports Management
+IT,Blockchain,Smart Contract Developer,Smart Contracts; Solidity; Decentralized Apps; Consensus Algorithms,Coursera: Blockchain Basics; Udemy: Ethereum and Solidity
+Education,Instructional Designer,E-learning Designer,Storyboarding; Assessment Design; E-learning Tools,edX: Curriculum Development; Coursera: E-learning Design; Udemy: Instructional Design
+Education,Counselor,Career Counselor,Active Listening; Empathy; Problem Solving; Advising,Coursera: Counseling Skills; edX: Psychology; Udemy: Career Counseling
+Trades,HVAC Technician,Installation Technician,Installation; Troubleshooting; Maintenance,YouTube: HVAC Tutorials; Udemy: HVAC Installation; Coursera: HVAC Basics
+Trades,Electrician,Commercial Electrician,Safety Standards; Troubleshooting; Wiring,edX: Electrical Safety; Udemy: Residential Wiring
+IT,Blockchain,Blockchain Developer,Solidity; Consensus Algorithms; Smart Contracts; Decentralized Apps; Cryptography,edX: Blockchain for Business; Coursera: Blockchain Basics; Udemy: Ethereum and Solidity
+Healthcare,Medical Technician,Surgical Technician,Lab Techniques; Equipment Operation; Sample Analysis; Safety Protocols,edX: Health Technology; Udemy: Radiology Technician
+Creative,Graphic Designer,Brand Designer,Creativity; Branding; Adobe Illustrator; Adobe Photoshop,Coursera: Graphic Design; LinkedIn Learning: Branding; Udemy: Adobe Photoshop
+Finance,Accountant,Forensic Accountant,Bookkeeping; Auditing; Accounting Software; Tax Preparation,edX: Financial Accounting; Coursera: Accounting Basics; Udemy: Tax Preparation
+IT,Cybersecurity,Security Engineer,Ethical Hacking; Risk Assessment; Network Security; Forensics; Firewall Management; Incident Response,Coursera: IBM Cybersecurity Analyst; Udemy: Ethical Hacking
+Trades,Plumber,Commercial Plumber,Pipefitting; Repair; Blueprint Reading,YouTube: Plumbing Tips; Coursera: Plumbing Basics
+Marketing,Brand Manager,Corporate Brand Manager,Brand Strategy; Communication; Marketing,Udemy: Marketing; Coursera: Brand Strategy
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; EdTech Tools; Data Analysis,edX: Educational Technology; Udemy: Learning Management Systems; Coursera: EdTech Tools
+Healthcare,Nurse,Nurse Anesthetist,Medication Administration; Compassion; Patient Care; BLS; Monitoring,Udemy: Nursing Skills; Coursera: Nursing Fundamentals; edX: Patient Care
+Education,Instructional Designer,Curriculum Developer,Storyboarding; E-learning Tools; Assessment Design,edX: Curriculum Development; Coursera: E-learning Design
+Education,Teacher,Elementary Teacher,Student Assessment; Curriculum Development; Lesson Planning; Classroom Management,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+Business,Project Manager,Waterfall Project Manager,Project Planning; Team Leadership; Risk Management,edX: Risk Management; Udemy: Agile Methodologies; Coursera: Project Management
+Marketing,Market Research Analyst,Consumer Insights Analyst,Reporting; Survey Design; Data Analysis,Coursera: Market Research; Udemy: Survey Design; edX: Consumer Behavior
+Creative,Writer,Technical Writer,SEO; Editing; Research; Writing,Coursera: Writing Skills; Udemy: Content Writing; edX: Technical Writing
+Trades,Carpenter,Finish Carpenter,Measuring; Woodworking; Blueprint Reading,Udemy: Woodworking; YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; EdTech Tools; Data Analysis,edX: Educational Technology; Coursera: EdTech Tools
+Finance,Financial Analyst,Investment Analyst,Data Analysis; Financial Modeling; Risk Management; Accounting; Excel,edX: Investment Management; Coursera: Financial Markets
+Sports,Athlete,Amateur Athlete,Physical Fitness; Teamwork; Discipline,YouTube: Fitness Motivation; Coursera: Sports Science
+Trades,Plumber,Commercial Plumber,Pipefitting; Repair; Blueprint Reading,Coursera: Plumbing Basics; Udemy: Pipefitting
+Creative,Graphic Designer,UX/UI Designer,Branding; Adobe Photoshop; Adobe Illustrator; Creativity,LinkedIn Learning: Branding; Coursera: Graphic Design; Udemy: Adobe Photoshop
+IT,Blockchain,Smart Contract Developer,Decentralized Apps; Smart Contracts; Cryptography; Solidity,edX: Blockchain for Business; Udemy: Ethereum and Solidity; Coursera: Blockchain Basics
+Healthcare,Therapist,Physical Therapist,Therapeutic Techniques; Communication; Rehabilitation; Patient Care,Udemy: Speech Therapy; edX: Rehabilitation Sciences
+Business,Project Manager,Agile Project Manager,Project Planning; Team Leadership; Risk Management,Udemy: Agile Methodologies; edX: Risk Management; Coursera: Project Management
+Business,Business Analyst,Systems Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Udemy: Process Improvement; edX: Systems Analysis; Coursera: Business Analysis
+Marketing,Public Relations Specialist,Media Relations,Media Relations; Crisis Management; Communication,LinkedIn Learning: Media Relations; Coursera: PR Basics
+Business,Entrepreneur,Tech Startup Founder,Fundraising; Business Strategy; Leadership,Coursera: Entrepreneurship; Udemy: Startup Strategies; edX: Business Management
+IT,Data Scientist,Data Analyst,Machine Learning; Statistics; Python; Data Visualization; Big Data; Data Wrangling,edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Trades,Mechanic,Diesel Mechanic,Diagnostics; Auto Repair; Tool Use,Coursera: Auto Repair; YouTube: Mechanic Tips; Udemy: Diagnostic Tools
+Creative,Graphic Designer,UX/UI Designer,Adobe Illustrator; Adobe Photoshop; Branding; Creativity,LinkedIn Learning: Branding; Udemy: Adobe Photoshop; Coursera: Graphic Design
+Finance,Accountant,Tax Accountant,Tax Preparation; Accounting Software; Bookkeeping; Auditing,edX: Financial Accounting; Udemy: Tax Preparation
+Creative,Animator,2D Animator,Storytelling; Animation Software; Creativity,Coursera: Animation Basics; edX: Digital Media
+Creative,Photographer,Portrait Photographer,Lighting; Camera Operation; Editing,YouTube: Photography Tips; Coursera: Photography
+Education,Counselor,Career Counselor,Active Listening; Problem Solving; Advising; Empathy,Udemy: Career Counseling; edX: Psychology; Coursera: Counseling Skills
+Trades,HVAC Technician,Installation Technician,Installation; Maintenance; Troubleshooting,YouTube: HVAC Tutorials; Udemy: HVAC Installation
+Business,Consultant,Management Consultant,Industry Knowledge; Communication; Problem Solving,LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals; Udemy: Problem Solving
+IT,Blockchain,Blockchain Developer,Smart Contracts; Decentralized Apps; Consensus Algorithms; Cryptography; Solidity,edX: Blockchain for Business; Udemy: Ethereum and Solidity; Coursera: Blockchain Basics
+Education,Teacher,Elementary Teacher,Classroom Management; Curriculum Development; Lesson Planning; Student Assessment,Udemy: Classroom Management; Coursera: Teaching Strategies
+Creative,Writer,Copywriter,Research; SEO; Editing; Writing,edX: Technical Writing; Coursera: Writing Skills; Udemy: Content Writing
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Reporting; Data Analysis,edX: Consumer Behavior; Coursera: Market Research
+IT,Cybersecurity,Ethical Hacker,Ethical Hacking; Incident Response; Network Security; Forensics,Udemy: Ethical Hacking; Coursera: IBM Cybersecurity Analyst
+Education,Instructional Designer,Curriculum Developer,Assessment Design; Storyboarding; E-learning Tools,Udemy: Instructional Design; Coursera: E-learning Design; edX: Curriculum Development
+Marketing,Brand Manager,Corporate Brand Manager,Communication; Brand Strategy; Marketing,LinkedIn Learning: Communication; Udemy: Marketing
+IT,AI Engineer,Computer Vision Engineer,Computer Vision; TensorFlow; Neural Networks; PyTorch; Deep Learning; Python,Coursera: AI For Everyone; edX: Artificial Intelligence
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,Coursera: Sports Officiating; Udemy: Rules and Regulations
+Business,HR Specialist,Recruitment Specialist,Compliance; Employee Relations; Recruitment,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Trades,HVAC Technician,Maintenance Technician,Troubleshooting; Maintenance; Installation,Coursera: HVAC Basics; Udemy: HVAC Installation; YouTube: HVAC Tutorials
+Healthcare,Therapist,Occupational Therapist,Therapeutic Techniques; Communication; Rehabilitation; Patient Care,edX: Rehabilitation Sciences; Coursera: Physical Therapy
+Marketing,Market Research Analyst,Consumer Insights Analyst,Reporting; Data Analysis; Survey Design,Coursera: Market Research; edX: Consumer Behavior
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Employee Relations; Compliance,LinkedIn Learning: Employee Relations; Udemy: Recruitment; Coursera: HR Management
+Education,Professor,Associate Professor,Teaching; Publication; Academic Writing; Research,edX: Higher Education; Udemy: Research Methods
+Trades,Plumber,Commercial Plumber,Pipefitting; Blueprint Reading; Repair,Udemy: Pipefitting; YouTube: Plumbing Tips
+IT,Data Scientist,AI Engineer,Python; Machine Learning; Data Wrangling; Data Visualization,edX: Data Science MicroMasters; Coursera: Data Science Specialization
+Sports,Coach,Head Coach,Strategy; Motivation; Training,YouTube: Motivation Techniques; Coursera: Coaching Skills; Udemy: Sports Strategy
+Creative,Graphic Designer,UX/UI Designer,Branding; Creativity; Adobe Illustrator; Adobe Photoshop,Udemy: Adobe Photoshop; Coursera: Graphic Design
+Sports,Fitness Trainer,Personal Trainer,Nutrition; Personal Training; Fitness Planning,YouTube: Workout Plans; Udemy: Nutrition; Coursera: Personal Training
+Trades,Welder,Structural Welder,Blueprint Reading; Welding Techniques; Safety,edX: Welding Safety; Coursera: Welding Techniques; Udemy: Blueprint Reading
+Education,Professor,Associate Professor,Publication; Research; Teaching; Academic Writing,Udemy: Research Methods; Coursera: Academic Writing; edX: Higher Education
+Sports,Sports Analyst,Data Analyst,Data Analysis; Communication; Game Analysis,Coursera: Sports Analytics; Udemy: Data Analysis
+IT,Software Developer,DevOps Engineer,Version Control; Programming; API Design; Agile Methodologies; Debugging,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp
+Trades,Mechanic,Diesel Mechanic,Tool Use; Auto Repair; Diagnostics,Coursera: Auto Repair; Udemy: Diagnostic Tools
+Sports,Coach,Assistant Coach,Strategy; Motivation; Training,YouTube: Motivation Techniques; Udemy: Sports Strategy; Coursera: Coaching Skills
+Sports,Sports Analyst,Data Analyst,Game Analysis; Data Analysis; Communication,Coursera: Sports Analytics; Udemy: Data Analysis; edX: Sports Management
+Education,Instructional Designer,E-learning Designer,Assessment Design; Storyboarding; E-learning Tools,Coursera: E-learning Design; Udemy: Instructional Design
+Trades,Welder,Pipe Welder,Safety; Welding Techniques; Blueprint Reading,Coursera: Welding Techniques; Udemy: Blueprint Reading; edX: Welding Safety
+Education,Counselor,Academic Counselor,Problem Solving; Advising; Empathy; Active Listening,Udemy: Career Counseling; Coursera: Counseling Skills; edX: Psychology
+Marketing,Brand Manager,Product Brand Manager,Communication; Marketing; Brand Strategy,Udemy: Marketing; LinkedIn Learning: Communication
+Creative,Writer,Technical Writer,Editing; SEO; Research; Writing,Coursera: Writing Skills; Udemy: Content Writing; edX: Technical Writing
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Lab Techniques; Sample Analysis; Equipment Operation,edX: Health Technology; Coursera: Medical Laboratory; Udemy: Radiology Technician
+Education,Teacher,High School Teacher,Classroom Management; Lesson Planning; Curriculum Development; Student Assessment,Udemy: Classroom Management; edX: Education
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,Udemy: Recruitment; Coursera: HR Management
+IT,AI Engineer,Robotics Engineer,TensorFlow; Deep Learning; Computer Vision; Python; PyTorch; Neural Networks,Udacity: Deep Learning Nanodegree; edX: Artificial Intelligence
+Education,Professor,Assistant Professor,Publication; Academic Writing; Teaching; Research,Udemy: Research Methods; edX: Higher Education
+Sports,Fitness Trainer,Group Fitness Instructor,Personal Training; Fitness Planning; Nutrition,Coursera: Personal Training; YouTube: Workout Plans; Udemy: Nutrition
+IT,Cloud Computing,Cloud Engineer,CI/CD; Azure; AWS; Terraform; Docker; Kubernetes,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Trades,Mechanic,Auto Mechanic,Auto Repair; Diagnostics; Tool Use,Coursera: Auto Repair; Udemy: Diagnostic Tools
+Finance,Accountant,Tax Accountant,Tax Preparation; Auditing; Accounting Software; Bookkeeping,Udemy: Tax Preparation; Coursera: Accounting Basics; edX: Financial Accounting
+Healthcare,Pharmacist,Clinical Pharmacist,Drug Interaction; Pharmacology; Regulatory Knowledge; Prescription Management,Coursera: Drug Commercialization; edX: Pharmacy Practice; Udemy: Pharmacology
+Sports,Sports Official,Referee,Fair Play; Communication; Rule Enforcement,Coursera: Sports Officiating; YouTube: Referee Training; Udemy: Rules and Regulations
+Trades,Plumber,Commercial Plumber,Pipefitting; Repair; Blueprint Reading,Udemy: Pipefitting; Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Business,Entrepreneur,Small Business Owner,Fundraising; Leadership; Business Strategy,Udemy: Startup Strategies; edX: Business Management; Coursera: Entrepreneurship
+Education,Instructional Designer,E-learning Designer,Storyboarding; E-learning Tools; Assessment Design,Coursera: E-learning Design; edX: Curriculum Development; Udemy: Instructional Design
+Sports,Fitness Trainer,Personal Trainer,Nutrition; Personal Training; Fitness Planning,Coursera: Personal Training; YouTube: Workout Plans; Udemy: Nutrition
+Education,Counselor,Career Counselor,Empathy; Active Listening; Problem Solving; Advising,Udemy: Career Counseling; edX: Psychology; Coursera: Counseling Skills
+IT,AI Engineer,Robotics Engineer,Computer Vision; Deep Learning; PyTorch; TensorFlow,Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone
+Creative,Writer,Content Writer,Writing; Research; Editing; SEO,Udemy: Content Writing; edX: Technical Writing; Coursera: Writing Skills
+Finance,Financial Planner,Wealth Manager,Retirement Planning; Investment Strategies; Portfolio Management,Coursera: Retirement Planning; Udemy: Wealth Management; edX: Portfolio Management
+Finance,Trader,Stock Trader,Market Analysis; Risk Management; Trading Platforms,Investopedia: Stock Market; Coursera: Trading Basics
+Trades,Electrician,Commercial Electrician,Safety Standards; Wiring; Troubleshooting,Coursera: Electrical Fundamentals; edX: Electrical Safety
+IT,Blockchain,Blockchain Developer,Decentralized Apps; Solidity; Cryptography; Smart Contracts,Coursera: Blockchain Basics; edX: Blockchain for Business
+Finance,Financial Planner,Wealth Manager,Retirement Planning; Investment Strategies; Portfolio Management,Coursera: Retirement Planning; edX: Portfolio Management; Udemy: Wealth Management
+Marketing,Public Relations Specialist,Media Relations,Communication; Crisis Management; Media Relations,LinkedIn Learning: Media Relations; Udemy: Crisis Management; Coursera: PR Basics
+Sports,Athlete,Amateur Athlete,Physical Fitness; Teamwork; Discipline,Udemy: Physical Training; YouTube: Fitness Motivation; Coursera: Sports Science
+Marketing,Digital Marketer,PPC Specialist,Google Analytics; SEO; Content Marketing; Social Media,Coursera: Digital Marketing; Udemy: SEO Training; Google Digital Garage
+Sports,Sports Official,Referee,Rule Enforcement; Communication; Fair Play,YouTube: Referee Training; Udemy: Rules and Regulations; Coursera: Sports Officiating
+Sports,Fitness Trainer,Personal Trainer,Personal Training; Fitness Planning; Nutrition,Udemy: Nutrition; Coursera: Personal Training
+Sports,Sports Analyst,Data Analyst,Game Analysis; Data Analysis; Communication,Coursera: Sports Analytics; edX: Sports Management; Udemy: Data Analysis
+Healthcare,Medical Technician,Surgical Technician,Safety Protocols; Equipment Operation; Lab Techniques; Sample Analysis,Coursera: Medical Laboratory; Udemy: Radiology Technician; edX: Health Technology
+IT,Software Developer,Backend Developer,Programming; Version Control; API Design; Agile Methodologies; Problem Solving; Debugging,FreeCodeCamp: Responsive Web Design; Coursera: Python for Everybody; Udemy: The Complete Web Developer Bootcamp
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,Coursera: Market Research; edX: Consumer Behavior
+Creative,Video Editor,YouTube Content Editor,Graphic Design; Storytelling; Editing Software,YouTube: Video Tutorials; Udemy: Film Editing; Coursera: Video Editing
+Business,Business Analyst,Systems Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Coursera: Business Analysis; Udemy: Process Improvement; edX: Systems Analysis
+Business,Project Manager,Waterfall Project Manager,Project Planning; Risk Management; Team Leadership,Udemy: Agile Methodologies; edX: Risk Management; Coursera: Project Management
+Trades,Electrician,Commercial Electrician,Safety Standards; Wiring; Troubleshooting,Coursera: Electrical Fundamentals; Udemy: Residential Wiring
+Finance,Financial Analyst,Risk Analyst,Accounting; Data Analysis; Excel; Risk Management,Coursera: Financial Markets; Udemy: Excel for Finance
+Business,Entrepreneur,Small Business Owner,Business Strategy; Fundraising; Leadership,edX: Business Management; Coursera: Entrepreneurship
+Healthcare,Doctor,Pediatrician,Emergency Response; Medical Knowledge; Diagnosis; Communication,Khan Academy: Health & Medicine; Medscape: Clinical Updates
+Healthcare,Nurse,Registered Nurse,BLS; Compassion; Patient Care; Medication Administration; Monitoring,edX: Patient Care; Udemy: Nursing Skills
+Education,Teacher,Special Education Teacher,Curriculum Development; Lesson Planning; Student Assessment; Classroom Management,edX: Education; Udemy: Classroom Management
+Education,Instructional Designer,E-learning Designer,Assessment Design; E-learning Tools; Storyboarding,edX: Curriculum Development; Coursera: E-learning Design
+Marketing,Brand Manager,Product Brand Manager,Marketing; Communication; Brand Strategy,Udemy: Marketing; Coursera: Brand Strategy; LinkedIn Learning: Communication
+Healthcare,Nurse,Nurse Practitioner,Medication Administration; Monitoring; BLS; Compassion,edX: Patient Care; Udemy: Nursing Skills
+Business,Consultant,Strategy Consultant,Problem Solving; Industry Knowledge; Communication,Udemy: Problem Solving; Coursera: Consulting Fundamentals
+Education,Counselor,Academic Counselor,Active Listening; Problem Solving; Advising; Empathy,Coursera: Counseling Skills; Udemy: Career Counseling; edX: Psychology
+Finance,Financial Planner,Retirement Planner,Investment Strategies; Portfolio Management; Retirement Planning,Udemy: Wealth Management; Coursera: Retirement Planning
+IT,Cybersecurity,Ethical Hacker,Network Security; Forensics; Incident Response; Risk Assessment,Coursera: IBM Cybersecurity Analyst; Cybrary: Cybersecurity Fundamentals
+Finance,Financial Planner,Retirement Planner,Investment Strategies; Portfolio Management; Retirement Planning,edX: Portfolio Management; Coursera: Retirement Planning
+Trades,Electrician,Commercial Electrician,Safety Standards; Troubleshooting; Wiring,Coursera: Electrical Fundamentals; Udemy: Residential Wiring
+IT,Blockchain,Blockchain Developer,Decentralized Apps; Consensus Algorithms; Cryptography; Smart Contracts; Solidity,edX: Blockchain for Business; Coursera: Blockchain Basics
+IT,AI Engineer,Computer Vision Engineer,Python; Neural Networks; Deep Learning; TensorFlow,edX: Artificial Intelligence; Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone
+Marketing,Influencer,Social Media Influencer,Social Media; Audience Engagement; Content Creation,Udemy: Social Media Marketing; Instagram for Business; YouTube Creator Academy
+IT,Software Developer,Full Stack Developer,Problem Solving; API Design; Agile Methodologies; Debugging; Programming; Version Control,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design
+Business,Consultant,Strategy Consultant,Communication; Problem Solving; Industry Knowledge,Coursera: Consulting Fundamentals; Udemy: Problem Solving; LinkedIn Learning: Industry Insights
+IT,Data Scientist,AI Engineer,Big Data; Machine Learning; Data Wrangling; Python,Coursera: Data Science Specialization; edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Trades,Plumber,Residential Plumber,Repair; Pipefitting; Blueprint Reading,Coursera: Plumbing Basics; YouTube: Plumbing Tips; Udemy: Pipefitting
+Trades,Electrician,Residential Electrician,Wiring; Safety Standards; Troubleshooting,edX: Electrical Safety; Coursera: Electrical Fundamentals; Udemy: Residential Wiring
+Healthcare,Nurse,Nurse Anesthetist,Patient Care; Compassion; Monitoring; BLS; Medication Administration,Coursera: Nursing Fundamentals; Udemy: Nursing Skills
+IT,AI Engineer,Robotics Engineer,Python; PyTorch; TensorFlow; Computer Vision; Neural Networks; Deep Learning,Coursera: AI For Everyone; edX: Artificial Intelligence; Udacity: Deep Learning Nanodegree
+Sports,Sports Analyst,Game Analyst,Game Analysis; Data Analysis; Communication,edX: Sports Management; Udemy: Data Analysis; Coursera: Sports Analytics
+Trades,Carpenter,Rough Carpenter,Blueprint Reading; Woodworking; Measuring,Coursera: Carpentry Skills; Udemy: Woodworking
+Trades,Carpenter,Rough Carpenter,Blueprint Reading; Measuring; Woodworking,YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+Creative,Photographer,Portrait Photographer,Camera Operation; Editing; Lighting,Udemy: Lighting Techniques; YouTube: Photography Tips; Coursera: Photography
+Marketing,Brand Manager,Product Brand Manager,Brand Strategy; Communication; Marketing,Udemy: Marketing; Coursera: Brand Strategy; LinkedIn Learning: Communication
+Trades,Electrician,Commercial Electrician,Wiring; Troubleshooting; Safety Standards,Udemy: Residential Wiring; Coursera: Electrical Fundamentals
+IT,Cloud Computing,Cloud Engineer,Docker; Azure; Terraform; CI/CD,Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect; Coursera: Cloud Computing Basics
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,Udemy: Marketing; Coursera: Brand Strategy
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,LinkedIn Learning: Employee Relations; Coursera: HR Management
+Sports,Coach,Head Coach,Motivation; Training; Strategy,Coursera: Coaching Skills; YouTube: Motivation Techniques
+Business,HR Specialist,Recruitment Specialist,Recruitment; Compliance; Employee Relations,LinkedIn Learning: Employee Relations; Coursera: HR Management; Udemy: Recruitment
+Creative,Video Editor,Film Editor,Editing Software; Graphic Design; Storytelling,Coursera: Video Editing; YouTube: Video Tutorials; Udemy: Film Editing
+Trades,Electrician,Residential Electrician,Troubleshooting; Safety Standards; Wiring,Coursera: Electrical Fundamentals; edX: Electrical Safety; Udemy: Residential Wiring
+IT,Cloud Computing,Site Reliability Engineer,Azure; CI/CD; AWS; Kubernetes; Docker,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Finance,Financial Analyst,Investment Analyst,Risk Management; Financial Modeling; Excel; Accounting; Data Analysis,edX: Investment Management; Udemy: Excel for Finance
+Creative,Video Editor,YouTube Content Editor,Storytelling; Editing Software; Graphic Design,Udemy: Film Editing; Coursera: Video Editing; YouTube: Video Tutorials
+Marketing,Market Research Analyst,Consumer Insights Analyst,Survey Design; Data Analysis; Reporting,Udemy: Survey Design; Coursera: Market Research
+Healthcare,Nurse,Nurse Anesthetist,Monitoring; Compassion; Medication Administration; BLS,Coursera: Nursing Fundamentals; Udemy: Nursing Skills
+Marketing,Market Research Analyst,Data Analyst,Reporting; Survey Design; Data Analysis,Coursera: Market Research; edX: Consumer Behavior; Udemy: Survey Design
+Sports,Athlete,Professional Athlete,Physical Fitness; Discipline; Teamwork,Coursera: Sports Science; Udemy: Physical Training
+Business,HR Specialist,Recruitment Specialist,Recruitment; Compliance; Employee Relations,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Reporting; Data Analysis,edX: Consumer Behavior; Udemy: Survey Design
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Communication; Brand Strategy,LinkedIn Learning: Communication; Coursera: Brand Strategy; Udemy: Marketing
+Creative,Video Editor,YouTube Content Editor,Storytelling; Editing Software; Graphic Design,Coursera: Video Editing; YouTube: Video Tutorials; Udemy: Film Editing
+Creative,Photographer,Event Photographer,Editing; Camera Operation; Lighting,Udemy: Lighting Techniques; YouTube: Photography Tips; Coursera: Photography
+Healthcare,Nurse,Registered Nurse,Medication Administration; BLS; Patient Care; Monitoring; Compassion,Udemy: Nursing Skills; Coursera: Nursing Fundamentals; edX: Patient Care
+Trades,Mechanic,Auto Mechanic,Diagnostics; Tool Use; Auto Repair,Coursera: Auto Repair; YouTube: Mechanic Tips; Udemy: Diagnostic Tools
+Education,Teacher,High School Teacher,Classroom Management; Curriculum Development; Lesson Planning; Student Assessment,Udemy: Classroom Management; Coursera: Teaching Strategies
+Sports,Sports Analyst,Game Analyst,Data Analysis; Communication; Game Analysis,edX: Sports Management; Coursera: Sports Analytics; Udemy: Data Analysis
+Business,Business Analyst,Process Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Udemy: Process Improvement; edX: Systems Analysis; Coursera: Business Analysis
+Healthcare,Pharmacist,Retail Pharmacist,Pharmacology; Prescription Management; Drug Interaction; Regulatory Knowledge,edX: Pharmacy Practice; Coursera: Drug Commercialization
+Trades,Welder,Structural Welder,Safety; Blueprint Reading; Welding Techniques,edX: Welding Safety; Udemy: Blueprint Reading
+Marketing,Influencer,Social Media Influencer,Social Media; Content Creation; Audience Engagement,YouTube Creator Academy; Instagram for Business; Udemy: Social Media Marketing
+IT,Data Scientist,Machine Learning Engineer,Python; Data Visualization; Data Wrangling; Statistics; Big Data,Coursera: Data Science Specialization; edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Trades,HVAC Technician,Maintenance Technician,Troubleshooting; Maintenance; Installation,Udemy: HVAC Installation; Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Education,Education Technologist,EdTech Specialist,Data Analysis; EdTech Tools; Learning Management Systems,Udemy: Learning Management Systems; Coursera: EdTech Tools; edX: Educational Technology
+Creative,Graphic Designer,UX/UI Designer,Adobe Photoshop; Branding; Creativity; Adobe Illustrator,Udemy: Adobe Photoshop; LinkedIn Learning: Branding; Coursera: Graphic Design
+Finance,Trader,Forex Trader,Risk Management; Market Analysis; Trading Platforms,Coursera: Trading Basics; Investopedia: Stock Market; Udemy: Forex Trading
+IT,Blockchain,Smart Contract Developer,Consensus Algorithms; Cryptography; Smart Contracts; Solidity; Decentralized Apps,Udemy: Ethereum and Solidity; Coursera: Blockchain Basics
+Business,HR Specialist,Employee Relations Specialist,Employee Relations; Compliance; Recruitment,LinkedIn Learning: Employee Relations; Coursera: HR Management
+Healthcare,Doctor,Psychiatrist,Emergency Response; Surgery; Diagnosis; Communication; Medical Knowledge,Coursera: Anatomy Specialization; Khan Academy: Health & Medicine; Medscape: Clinical Updates
+Business,Consultant,Strategy Consultant,Communication; Industry Knowledge; Problem Solving,Udemy: Problem Solving; Coursera: Consulting Fundamentals; LinkedIn Learning: Industry Insights
+IT,AI Engineer,Deep Learning Engineer,Python; Deep Learning; PyTorch; TensorFlow,Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+Business,Project Manager,Waterfall Project Manager,Risk Management; Project Planning; Team Leadership,Coursera: Project Management; Udemy: Agile Methodologies
+Trades,HVAC Technician,Installation Technician,Troubleshooting; Maintenance; Installation,Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Creative,Animator,2D Animator,Creativity; Animation Software; Storytelling,Coursera: Animation Basics; Udemy: 3D Animation; edX: Digital Media
+Healthcare,Nurse,Nurse Anesthetist,BLS; Patient Care; Monitoring; Compassion; Medication Administration,edX: Patient Care; Udemy: Nursing Skills; Coursera: Nursing Fundamentals
+Healthcare,Therapist,Speech Therapist,Therapeutic Techniques; Rehabilitation; Patient Care; Communication,Coursera: Physical Therapy; edX: Rehabilitation Sciences; Udemy: Speech Therapy
+Sports,Fitness Trainer,Group Fitness Instructor,Nutrition; Personal Training; Fitness Planning,Udemy: Nutrition; YouTube: Workout Plans; Coursera: Personal Training
+Sports,Coach,Head Coach,Motivation; Training; Strategy,Udemy: Sports Strategy; Coursera: Coaching Skills
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,YouTube: Referee Training; Udemy: Rules and Regulations; Coursera: Sports Officiating
+Creative,Photographer,Portrait Photographer,Editing; Lighting; Camera Operation,Coursera: Photography; Udemy: Lighting Techniques; YouTube: Photography Tips
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Lab Techniques; Equipment Operation; Sample Analysis,Coursera: Medical Laboratory; Udemy: Radiology Technician; edX: Health Technology
+Finance,Financial Planner,Retirement Planner,Retirement Planning; Investment Strategies; Portfolio Management,Udemy: Wealth Management; edX: Portfolio Management; Coursera: Retirement Planning
+Sports,Sports Analyst,Game Analyst,Communication; Game Analysis; Data Analysis,edX: Sports Management; Udemy: Data Analysis; Coursera: Sports Analytics
+IT,Cloud Computing,Site Reliability Engineer,CI/CD; Terraform; AWS; Kubernetes; Azure; Docker,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners
+IT,Cybersecurity,Security Analyst,Forensics; Risk Assessment; Firewall Management; Incident Response,Udemy: Ethical Hacking; Coursera: IBM Cybersecurity Analyst; Cybrary: Cybersecurity Fundamentals
+IT,Software Developer,Full Stack Developer,API Design; Programming; Debugging; Version Control,Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Creative,Graphic Designer,Web Designer,Branding; Adobe Illustrator; Adobe Photoshop; Creativity,Coursera: Graphic Design; Udemy: Adobe Photoshop
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; Data Analysis; EdTech Tools,edX: Educational Technology; Udemy: Learning Management Systems
+Business,HR Specialist,Recruitment Specialist,Employee Relations; Recruitment; Compliance,Udemy: Recruitment; Coursera: HR Management
+Trades,Mechanic,Diesel Mechanic,Diagnostics; Auto Repair; Tool Use,YouTube: Mechanic Tips; Udemy: Diagnostic Tools; Coursera: Auto Repair
+Creative,Photographer,Portrait Photographer,Editing; Camera Operation; Lighting,YouTube: Photography Tips; Udemy: Lighting Techniques; Coursera: Photography
+Finance,Financial Analyst,Risk Analyst,Risk Management; Accounting; Data Analysis; Excel; Financial Modeling,Udemy: Excel for Finance; edX: Investment Management; Coursera: Financial Markets
+Business,Entrepreneur,Social Entrepreneur,Leadership; Fundraising; Business Strategy,Udemy: Startup Strategies; Coursera: Entrepreneurship
+Business,Consultant,Management Consultant,Communication; Problem Solving; Industry Knowledge,Udemy: Problem Solving; LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Education,Teacher,Special Education Teacher,Student Assessment; Classroom Management; Lesson Planning; Curriculum Development,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+Trades,Mechanic,Auto Mechanic,Tool Use; Auto Repair; Diagnostics,Udemy: Diagnostic Tools; Coursera: Auto Repair
+Sports,Athlete,Amateur Athlete,Teamwork; Discipline; Physical Fitness,Coursera: Sports Science; Udemy: Physical Training; YouTube: Fitness Motivation
+Education,Teacher,Elementary Teacher,Curriculum Development; Classroom Management; Student Assessment; Lesson Planning,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+Finance,Accountant,Forensic Accountant,Bookkeeping; Accounting Software; Auditing; Tax Preparation,edX: Financial Accounting; Coursera: Accounting Basics
+Creative,Video Editor,YouTube Content Editor,Graphic Design; Storytelling; Editing Software,Udemy: Film Editing; YouTube: Video Tutorials
+Creative,Video Editor,YouTube Content Editor,Storytelling; Graphic Design; Editing Software,YouTube: Video Tutorials; Coursera: Video Editing; Udemy: Film Editing
+Trades,Plumber,Commercial Plumber,Pipefitting; Blueprint Reading; Repair,Coursera: Plumbing Basics; YouTube: Plumbing Tips; Udemy: Pipefitting
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,Coursera: Electrical Fundamentals; edX: Electrical Safety; Udemy: Residential Wiring
+IT,Data Scientist,AI Engineer,Python; Statistics; Data Wrangling; Big Data; Data Visualization; Machine Learning,Coursera: Data Science Specialization; edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Sports,Sports Official,Umpire,Fair Play; Communication; Rule Enforcement,Coursera: Sports Officiating; Udemy: Rules and Regulations
+Trades,Plumber,Residential Plumber,Pipefitting; Blueprint Reading; Repair,Udemy: Pipefitting; Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Finance,Trader,Forex Trader,Trading Platforms; Market Analysis; Risk Management,Udemy: Forex Trading; Coursera: Trading Basics
+Education,Teacher,High School Teacher,Student Assessment; Curriculum Development; Lesson Planning; Classroom Management,Udemy: Classroom Management; edX: Education; Coursera: Teaching Strategies
+Creative,Animator,2D Animator,Storytelling; Animation Software; Creativity,edX: Digital Media; Udemy: 3D Animation; Coursera: Animation Basics
+Marketing,Digital Marketer,Social Media Manager,Content Marketing; Google Analytics; Social Media; SEO,Udemy: SEO Training; Google Digital Garage
+Trades,Electrician,Commercial Electrician,Troubleshooting; Safety Standards; Wiring,Udemy: Residential Wiring; edX: Electrical Safety; Coursera: Electrical Fundamentals
+IT,Cloud Computing,Site Reliability Engineer,AWS; CI/CD; Kubernetes; Azure; Docker,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners
+Marketing,Public Relations Specialist,Crisis Management,Media Relations; Communication; Crisis Management,Coursera: PR Basics; LinkedIn Learning: Media Relations; Udemy: Crisis Management
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,Udemy: Survey Design; Coursera: Market Research; edX: Consumer Behavior
+Trades,Plumber,Residential Plumber,Pipefitting; Blueprint Reading; Repair,Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Creative,Graphic Designer,Brand Designer,Branding; Adobe Illustrator; Creativity; Adobe Photoshop,Udemy: Adobe Photoshop; Coursera: Graphic Design
+Healthcare,Doctor,Pediatrician,Patient Care; Emergency Response; Diagnosis; Surgery,Khan Academy: Health & Medicine; Medscape: Clinical Updates; Coursera: Anatomy Specialization
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; EdTech Tools; Data Analysis,Udemy: Learning Management Systems; Coursera: EdTech Tools; edX: Educational Technology
+Creative,Writer,Technical Writer,SEO; Writing; Editing; Research,Udemy: Content Writing; Coursera: Writing Skills
+Finance,Financial Analyst,Budget Analyst,Accounting; Risk Management; Data Analysis; Financial Modeling; Excel,Coursera: Financial Markets; edX: Investment Management; Udemy: Excel for Finance
+Education,Professor,Assistant Professor,Teaching; Research; Academic Writing; Publication,Udemy: Research Methods; edX: Higher Education; Coursera: Academic Writing
+Marketing,Digital Marketer,Social Media Manager,SEO; Social Media; Google Analytics; Content Marketing,Coursera: Digital Marketing; Udemy: SEO Training
+Healthcare,Doctor,Psychiatrist,Communication; Emergency Response; Surgery; Patient Care; Medical Knowledge,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization
+Education,Education Technologist,Learning Management System Admin,Data Analysis; EdTech Tools; Learning Management Systems,edX: Educational Technology; Coursera: EdTech Tools; Udemy: Learning Management Systems
+Healthcare,Therapist,Occupational Therapist,Patient Care; Rehabilitation; Communication; Therapeutic Techniques,Udemy: Speech Therapy; Coursera: Physical Therapy; edX: Rehabilitation Sciences
+IT,Blockchain,Blockchain Developer,Smart Contracts; Consensus Algorithms; Decentralized Apps; Cryptography; Solidity,Coursera: Blockchain Basics; Udemy: Ethereum and Solidity; edX: Blockchain for Business
+Healthcare,Medical Technician,Surgical Technician,Sample Analysis; Safety Protocols; Lab Techniques; Equipment Operation,Coursera: Medical Laboratory; edX: Health Technology
+Finance,Trader,Stock Trader,Risk Management; Market Analysis; Trading Platforms,Udemy: Forex Trading; Investopedia: Stock Market
+IT,Blockchain,Blockchain Developer,Decentralized Apps; Smart Contracts; Solidity; Cryptography; Consensus Algorithms,edX: Blockchain for Business; Coursera: Blockchain Basics
+Marketing,Brand Manager,Product Brand Manager,Brand Strategy; Marketing; Communication,Coursera: Brand Strategy; LinkedIn Learning: Communication; Udemy: Marketing
+Business,HR Specialist,Recruitment Specialist,Compliance; Recruitment; Employee Relations,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Finance,Financial Planner,Estate Planner,Retirement Planning; Portfolio Management; Investment Strategies,Coursera: Retirement Planning; Udemy: Wealth Management
+Education,Counselor,Academic Counselor,Empathy; Advising; Active Listening; Problem Solving,Coursera: Counseling Skills; Udemy: Career Counseling
+IT,Cloud Computing,Cloud Architect,CI/CD; Kubernetes; Terraform; Azure,Coursera: Cloud Computing Basics; Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect
+Trades,Electrician,Commercial Electrician,Wiring; Troubleshooting; Safety Standards,edX: Electrical Safety; Udemy: Residential Wiring
+Healthcare,Medical Technician,Radiology Technician,Equipment Operation; Safety Protocols; Lab Techniques; Sample Analysis,Coursera: Medical Laboratory; Udemy: Radiology Technician
+Creative,Video Editor,YouTube Content Editor,Editing Software; Graphic Design; Storytelling,Coursera: Video Editing; Udemy: Film Editing
+Creative,Graphic Designer,Brand Designer,Adobe Photoshop; Adobe Illustrator; Branding; Creativity,Coursera: Graphic Design; Udemy: Adobe Photoshop
+Creative,Animator,2D Animator,Animation Software; Creativity; Storytelling,edX: Digital Media; Udemy: 3D Animation
+Sports,Sports Analyst,Game Analyst,Communication; Game Analysis; Data Analysis,Udemy: Data Analysis; Coursera: Sports Analytics
+IT,Data Scientist,NLP Specialist,Python; Machine Learning; Statistics; Data Visualization; Data Wrangling,Coursera: Data Science Specialization; Udacity: Machine Learning Engineer Nanodegree; edX: Data Science MicroMasters
+Marketing,Public Relations Specialist,Media Relations,Crisis Management; Communication; Media Relations,Udemy: Crisis Management; LinkedIn Learning: Media Relations
+Education,Professor,Assistant Professor,Academic Writing; Publication; Teaching; Research,edX: Higher Education; Coursera: Academic Writing
+Marketing,Brand Manager,Product Brand Manager,Brand Strategy; Marketing; Communication,LinkedIn Learning: Communication; Coursera: Brand Strategy
+Marketing,Influencer,Social Media Influencer,Audience Engagement; Social Media; Content Creation,YouTube Creator Academy; Udemy: Social Media Marketing; Instagram for Business
+Education,Professor,Assistant Professor,Research; Academic Writing; Publication; Teaching,Udemy: Research Methods; Coursera: Academic Writing
+Business,Entrepreneur,Small Business Owner,Business Strategy; Fundraising; Leadership,Udemy: Startup Strategies; Coursera: Entrepreneurship
+Finance,Financial Analyst,Risk Analyst,Excel; Accounting; Data Analysis; Risk Management,edX: Investment Management; Coursera: Financial Markets; Udemy: Excel for Finance
+Creative,Video Editor,YouTube Content Editor,Editing Software; Graphic Design; Storytelling,YouTube: Video Tutorials; Udemy: Film Editing
+Business,Project Manager,Agile Project Manager,Team Leadership; Risk Management; Project Planning,Udemy: Agile Methodologies; Coursera: Project Management
+Marketing,Digital Marketer,Content Marketer,Google Analytics; Content Marketing; SEO; Social Media,Coursera: Digital Marketing; Udemy: SEO Training; Google Digital Garage
+Business,Business Analyst,Process Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Coursera: Business Analysis; edX: Systems Analysis
+Sports,Coach,Assistant Coach,Training; Strategy; Motivation,Udemy: Sports Strategy; YouTube: Motivation Techniques
+Education,Education Technologist,EdTech Specialist,Data Analysis; EdTech Tools; Learning Management Systems,edX: Educational Technology; Coursera: EdTech Tools; Udemy: Learning Management Systems
+Business,Consultant,Strategy Consultant,Problem Solving; Communication; Industry Knowledge,LinkedIn Learning: Industry Insights; Udemy: Problem Solving
+Business,Entrepreneur,Small Business Owner,Leadership; Business Strategy; Fundraising,Coursera: Entrepreneurship; Udemy: Startup Strategies
+Healthcare,Medical Technician,Surgical Technician,Safety Protocols; Lab Techniques; Sample Analysis; Equipment Operation,edX: Health Technology; Udemy: Radiology Technician; Coursera: Medical Laboratory
+Education,Counselor,Career Counselor,Empathy; Advising; Problem Solving; Active Listening,Coursera: Counseling Skills; Udemy: Career Counseling
+Finance,Financial Planner,Retirement Planner,Investment Strategies; Portfolio Management; Retirement Planning,edX: Portfolio Management; Coursera: Retirement Planning; Udemy: Wealth Management
+Business,Consultant,Strategy Consultant,Problem Solving; Communication; Industry Knowledge,Coursera: Consulting Fundamentals; LinkedIn Learning: Industry Insights; Udemy: Problem Solving
+Marketing,Brand Manager,Corporate Brand Manager,Brand Strategy; Marketing; Communication,Coursera: Brand Strategy; Udemy: Marketing; LinkedIn Learning: Communication
+Creative,Writer,Copywriter,Writing; Research; Editing; SEO,Coursera: Writing Skills; Udemy: Content Writing; edX: Technical Writing
+Healthcare,Therapist,Occupational Therapist,Therapeutic Techniques; Rehabilitation; Communication; Patient Care,Udemy: Speech Therapy; Coursera: Physical Therapy; edX: Rehabilitation Sciences
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,Udemy: Residential Wiring; edX: Electrical Safety
+Business,HR Specialist,Recruitment Specialist,Compliance; Employee Relations; Recruitment,Coursera: HR Management; LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Marketing,Digital Marketer,Social Media Manager,Social Media; SEO; Content Marketing; Google Analytics,Udemy: SEO Training; Google Digital Garage; Coursera: Digital Marketing
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,Coursera: Electrical Fundamentals; edX: Electrical Safety; Udemy: Residential Wiring
+Creative,Graphic Designer,UX/UI Designer,Adobe Photoshop; Adobe Illustrator; Branding; Creativity,LinkedIn Learning: Branding; Coursera: Graphic Design
+Education,Instructional Designer,E-learning Designer,E-learning Tools; Storyboarding; Assessment Design,edX: Curriculum Development; Udemy: Instructional Design; Coursera: E-learning Design
+Education,Counselor,Career Counselor,Empathy; Active Listening; Problem Solving; Advising,edX: Psychology; Udemy: Career Counseling
+IT,Software Developer,DevOps Engineer,Agile Methodologies; Version Control; Programming; Problem Solving,FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Business,HR Specialist,Recruitment Specialist,Compliance; Employee Relations; Recruitment,Coursera: HR Management; Udemy: Recruitment
+Healthcare,Nurse,Nurse Practitioner,Medication Administration; Patient Care; Compassion; BLS; Monitoring,edX: Patient Care; Coursera: Nursing Fundamentals
+Sports,Coach,Assistant Coach,Motivation; Training; Strategy,YouTube: Motivation Techniques; Coursera: Coaching Skills
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Equipment Operation; Sample Analysis; Lab Techniques,Coursera: Medical Laboratory; edX: Health Technology
+Creative,Video Editor,YouTube Content Editor,Editing Software; Graphic Design; Storytelling,Coursera: Video Editing; Udemy: Film Editing
+IT,Data Scientist,NLP Specialist,Machine Learning; Data Wrangling; Statistics; Data Visualization; Python; Big Data,edX: Data Science MicroMasters; Coursera: Data Science Specialization; Udacity: Machine Learning Engineer Nanodegree
+Marketing,Brand Manager,Product Brand Manager,Communication; Marketing; Brand Strategy,LinkedIn Learning: Communication; Udemy: Marketing
+Trades,Mechanic,Diesel Mechanic,Diagnostics; Tool Use; Auto Repair,YouTube: Mechanic Tips; Udemy: Diagnostic Tools
+Marketing,Digital Marketer,Content Marketer,Google Analytics; Content Marketing; SEO; Social Media,Coursera: Digital Marketing; Google Digital Garage
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; EdTech Tools; Data Analysis,Coursera: EdTech Tools; Udemy: Learning Management Systems
+Sports,Sports Official,Umpire,Rule Enforcement; Communication; Fair Play,YouTube: Referee Training; Udemy: Rules and Regulations; Coursera: Sports Officiating
+Business,HR Specialist,Recruitment Specialist,Employee Relations; Compliance; Recruitment,Coursera: HR Management; Udemy: Recruitment
+IT,Software Developer,Full Stack Developer,API Design; Agile Methodologies; Programming; Version Control; Problem Solving,Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Creative,Video Editor,YouTube Content Editor,Storytelling; Editing Software; Graphic Design,Coursera: Video Editing; Udemy: Film Editing; YouTube: Video Tutorials
+Finance,Trader,Forex Trader,Risk Management; Trading Platforms; Market Analysis,Udemy: Forex Trading; Investopedia: Stock Market
+IT,Cloud Computing,Cloud Engineer,CI/CD; AWS; Docker; Terraform; Azure; Kubernetes,Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics; AWS Training: Solutions Architect
+Education,Instructional Designer,E-learning Designer,Assessment Design; Storyboarding; E-learning Tools,Udemy: Instructional Design; edX: Curriculum Development; Coursera: E-learning Design
+Healthcare,Pharmacist,Clinical Pharmacist,Drug Interaction; Prescription Management; Regulatory Knowledge; Pharmacology,edX: Pharmacy Practice; Coursera: Drug Commercialization
+Sports,Sports Official,Referee,Fair Play; Rule Enforcement; Communication,Coursera: Sports Officiating; YouTube: Referee Training
+Business,Project Manager,Waterfall Project Manager,Risk Management; Project Planning; Team Leadership,Coursera: Project Management; Udemy: Agile Methodologies
+Business,Project Manager,Agile Project Manager,Project Planning; Team Leadership; Risk Management,Udemy: Agile Methodologies; edX: Risk Management; Coursera: Project Management
+IT,Data Scientist,Machine Learning Engineer,Python; Data Wrangling; Data Visualization; Big Data; Statistics; Machine Learning,Udacity: Machine Learning Engineer Nanodegree; edX: Data Science MicroMasters
+Education,Teacher,Special Education Teacher,Student Assessment; Classroom Management; Lesson Planning; Curriculum Development,edX: Education; Coursera: Teaching Strategies
+Business,HR Specialist,Recruitment Specialist,Compliance; Recruitment; Employee Relations,LinkedIn Learning: Employee Relations; Udemy: Recruitment; Coursera: HR Management
+Trades,Plumber,Commercial Plumber,Blueprint Reading; Pipefitting; Repair,Coursera: Plumbing Basics; Udemy: Pipefitting
+IT,Cloud Computing,Cloud Architect,Azure; AWS; Docker; Terraform; Kubernetes; CI/CD,Coursera: Cloud Computing Basics; Udemy: Kubernetes for Beginners
+Sports,Sports Analyst,Game Analyst,Data Analysis; Game Analysis; Communication,Coursera: Sports Analytics; edX: Sports Management
+Trades,Welder,Pipe Welder,Safety; Welding Techniques; Blueprint Reading,edX: Welding Safety; Udemy: Blueprint Reading; Coursera: Welding Techniques
+IT,Blockchain,Smart Contract Developer,Solidity; Consensus Algorithms; Cryptography; Decentralized Apps,edX: Blockchain for Business; Coursera: Blockchain Basics
+Healthcare,Pharmacist,Clinical Pharmacist,Regulatory Knowledge; Prescription Management; Pharmacology; Drug Interaction,edX: Pharmacy Practice; Coursera: Drug Commercialization; Udemy: Pharmacology
+Marketing,Market Research Analyst,Consumer Insights Analyst,Survey Design; Reporting; Data Analysis,edX: Consumer Behavior; Udemy: Survey Design
+IT,Blockchain,Smart Contract Developer,Decentralized Apps; Consensus Algorithms; Cryptography; Solidity; Smart Contracts,edX: Blockchain for Business; Coursera: Blockchain Basics
+Creative,Writer,Copywriter,Writing; Editing; Research; SEO,Udemy: Content Writing; edX: Technical Writing; Coursera: Writing Skills
+Healthcare,Medical Technician,Radiology Technician,Lab Techniques; Sample Analysis; Equipment Operation; Safety Protocols,edX: Health Technology; Coursera: Medical Laboratory; Udemy: Radiology Technician
+Marketing,Public Relations Specialist,Crisis Management,Media Relations; Crisis Management; Communication,Udemy: Crisis Management; Coursera: PR Basics
+Creative,Writer,Copywriter,Writing; Editing; Research; SEO,Udemy: Content Writing; edX: Technical Writing; Coursera: Writing Skills
+Creative,Animator,2D Animator,Animation Software; Creativity; Storytelling,Udemy: 3D Animation; Coursera: Animation Basics; edX: Digital Media
+Sports,Sports Official,Referee,Communication; Rule Enforcement; Fair Play,YouTube: Referee Training; Coursera: Sports Officiating; Udemy: Rules and Regulations
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; Udemy: Recruitment; LinkedIn Learning: Employee Relations
+Healthcare,Medical Technician,Radiology Technician,Sample Analysis; Lab Techniques; Safety Protocols; Equipment Operation,Coursera: Medical Laboratory; Udemy: Radiology Technician
+Sports,Coach,Assistant Coach,Training; Strategy; Motivation,Coursera: Coaching Skills; YouTube: Motivation Techniques
+IT,Data Scientist,Data Analyst,Machine Learning; Data Wrangling; Big Data; Python; Statistics,Udacity: Machine Learning Engineer Nanodegree; Coursera: Data Science Specialization
+Education,Instructional Designer,Curriculum Developer,Storyboarding; E-learning Tools; Assessment Design,edX: Curriculum Development; Udemy: Instructional Design; Coursera: E-learning Design
+Creative,Writer,Technical Writer,Writing; SEO; Research; Editing,Udemy: Content Writing; Coursera: Writing Skills
+Healthcare,Pharmacist,Retail Pharmacist,Prescription Management; Regulatory Knowledge; Pharmacology; Drug Interaction,edX: Pharmacy Practice; Coursera: Drug Commercialization; Udemy: Pharmacology
+Healthcare,Therapist,Physical Therapist,Therapeutic Techniques; Communication; Patient Care; Rehabilitation,Udemy: Speech Therapy; Coursera: Physical Therapy
+Education,Counselor,Academic Counselor,Problem Solving; Empathy; Active Listening; Advising,edX: Psychology; Udemy: Career Counseling
+IT,Data Scientist,AI Engineer,Data Visualization; Big Data; Statistics; Machine Learning,edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Business,Entrepreneur,Small Business Owner,Leadership; Fundraising; Business Strategy,edX: Business Management; Coursera: Entrepreneurship; Udemy: Startup Strategies
+Creative,Photographer,Event Photographer,Editing; Lighting; Camera Operation,Udemy: Lighting Techniques; YouTube: Photography Tips
+Finance,Auditor,Internal Auditor,Internal Controls; Risk Assessment; Report Writing; Compliance,edX: Financial Auditing; Coursera: Auditing; Udemy: Internal Controls
+Healthcare,Pharmacist,Retail Pharmacist,Drug Interaction; Regulatory Knowledge; Prescription Management; Pharmacology,edX: Pharmacy Practice; Coursera: Drug Commercialization; Udemy: Pharmacology
+IT,Data Scientist,Data Analyst,Data Visualization; Data Wrangling; Statistics; Big Data; Python,Udacity: Machine Learning Engineer Nanodegree; Coursera: Data Science Specialization
+Healthcare,Pharmacist,Clinical Pharmacist,Pharmacology; Drug Interaction; Regulatory Knowledge; Prescription Management,Coursera: Drug Commercialization; Udemy: Pharmacology
+Education,Professor,Associate Professor,Publication; Research; Academic Writing; Teaching,Udemy: Research Methods; Coursera: Academic Writing
+IT,AI Engineer,Robotics Engineer,Computer Vision; Neural Networks; Deep Learning; Python; TensorFlow,Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone; edX: Artificial Intelligence
+Trades,Plumber,Commercial Plumber,Repair; Pipefitting; Blueprint Reading,YouTube: Plumbing Tips; Udemy: Pipefitting; Coursera: Plumbing Basics
+Sports,Coach,Assistant Coach,Strategy; Motivation; Training,Coursera: Coaching Skills; Udemy: Sports Strategy
+Creative,Video Editor,Film Editor,Storytelling; Editing Software; Graphic Design,Udemy: Film Editing; Coursera: Video Editing
+Finance,Financial Analyst,Budget Analyst,Excel; Data Analysis; Accounting; Risk Management,edX: Investment Management; Udemy: Excel for Finance; Coursera: Financial Markets
+Business,Business Analyst,Process Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Coursera: Business Analysis; Udemy: Process Improvement; edX: Systems Analysis
+Creative,Graphic Designer,Brand Designer,Branding; Adobe Illustrator; Adobe Photoshop; Creativity,Coursera: Graphic Design; Udemy: Adobe Photoshop
+Sports,Sports Analyst,Game Analyst,Game Analysis; Communication; Data Analysis,Udemy: Data Analysis; edX: Sports Management; Coursera: Sports Analytics
+IT,Software Developer,Full Stack Developer,API Design; Programming; Version Control; Agile Methodologies; Debugging; Problem Solving,Udemy: The Complete Web Developer Bootcamp; FreeCodeCamp: Responsive Web Design
+Marketing,Public Relations Specialist,Crisis Management,Crisis Management; Media Relations; Communication,Udemy: Crisis Management; LinkedIn Learning: Media Relations; Coursera: PR Basics
+Finance,Financial Planner,Retirement Planner,Portfolio Management; Retirement Planning; Investment Strategies,Coursera: Retirement Planning; Udemy: Wealth Management; edX: Portfolio Management
+Trades,Electrician,Residential Electrician,Safety Standards; Wiring; Troubleshooting,edX: Electrical Safety; Udemy: Residential Wiring
+Marketing,Public Relations Specialist,Crisis Management,Communication; Crisis Management; Media Relations,Udemy: Crisis Management; Coursera: PR Basics
+Education,Education Technologist,EdTech Specialist,EdTech Tools; Learning Management Systems; Data Analysis,Coursera: EdTech Tools; Udemy: Learning Management Systems; edX: Educational Technology
+Finance,Accountant,Management Accountant,Bookkeeping; Accounting Software; Tax Preparation; Auditing,edX: Financial Accounting; Udemy: Tax Preparation
+Marketing,Influencer,Social Media Influencer,Content Creation; Social Media; Audience Engagement,Instagram for Business; YouTube Creator Academy; Udemy: Social Media Marketing
+Business,Consultant,Management Consultant,Communication; Industry Knowledge; Problem Solving,Coursera: Consulting Fundamentals; Udemy: Problem Solving; LinkedIn Learning: Industry Insights
+Healthcare,Doctor,Surgeon,Communication; Diagnosis; Surgery; Medical Knowledge; Patient Care; Emergency Response,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization; Medscape: Clinical Updates
+Business,HR Specialist,Recruitment Specialist,Recruitment; Employee Relations; Compliance,LinkedIn Learning: Employee Relations; Coursera: HR Management; Udemy: Recruitment
+Trades,Welder,Pipe Welder,Blueprint Reading; Safety; Welding Techniques,Coursera: Welding Techniques; Udemy: Blueprint Reading; edX: Welding Safety
+Sports,Sports Analyst,Game Analyst,Communication; Game Analysis; Data Analysis,Udemy: Data Analysis; Coursera: Sports Analytics
+Business,Business Analyst,Process Analyst,Process Improvement; Stakeholder Management; Requirement Gathering,Coursera: Business Analysis; edX: Systems Analysis; Udemy: Process Improvement
+Healthcare,Nurse,Nurse Practitioner,Medication Administration; BLS; Monitoring; Patient Care,Udemy: Nursing Skills; edX: Patient Care
+Trades,HVAC Technician,Maintenance Technician,Maintenance; Installation; Troubleshooting,Udemy: HVAC Installation; Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Finance,Auditor,Internal Auditor,Compliance; Report Writing; Risk Assessment; Internal Controls,Udemy: Internal Controls; Coursera: Auditing; edX: Financial Auditing
+IT,Cloud Computing,Cloud Architect,Kubernetes; CI/CD; Docker; Azure; Terraform,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners
+Trades,HVAC Technician,Maintenance Technician,Troubleshooting; Installation; Maintenance,Udemy: HVAC Installation; Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Healthcare,Nurse,Nurse Practitioner,Patient Care; Medication Administration; Monitoring; Compassion,edX: Patient Care; Coursera: Nursing Fundamentals
+Business,Business Analyst,Systems Analyst,Requirement Gathering; Stakeholder Management; Process Improvement,Coursera: Business Analysis; Udemy: Process Improvement; edX: Systems Analysis
+Trades,Electrician,Residential Electrician,Troubleshooting; Wiring; Safety Standards,Udemy: Residential Wiring; Coursera: Electrical Fundamentals; edX: Electrical Safety
+Creative,Video Editor,YouTube Content Editor,Editing Software; Storytelling; Graphic Design,Udemy: Film Editing; YouTube: Video Tutorials; Coursera: Video Editing
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,Udemy: Survey Design; Coursera: Market Research; edX: Consumer Behavior
+Creative,Writer,Content Writer,Research; Writing; Editing; SEO,Udemy: Content Writing; edX: Technical Writing; Coursera: Writing Skills
+Finance,Financial Analyst,Risk Analyst,Risk Management; Accounting; Excel; Financial Modeling; Data Analysis,Udemy: Excel for Finance; edX: Investment Management; Coursera: Financial Markets
+IT,Software Developer,Full Stack Developer,Version Control; Programming; API Design; Agile Methodologies; Problem Solving; Debugging,FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Sports,Coach,Assistant Coach,Strategy; Motivation; Training,YouTube: Motivation Techniques; Udemy: Sports Strategy
+IT,Blockchain,Blockchain Developer,Decentralized Apps; Consensus Algorithms; Solidity; Smart Contracts; Cryptography,Coursera: Blockchain Basics; Udemy: Ethereum and Solidity; edX: Blockchain for Business
+Finance,Accountant,Forensic Accountant,Accounting Software; Auditing; Tax Preparation; Bookkeeping,edX: Financial Accounting; Coursera: Accounting Basics
+Business,Entrepreneur,Small Business Owner,Fundraising; Leadership; Business Strategy,Udemy: Startup Strategies; Coursera: Entrepreneurship
+Sports,Sports Analyst,Game Analyst,Communication; Game Analysis; Data Analysis,Coursera: Sports Analytics; Udemy: Data Analysis; edX: Sports Management
+Sports,Fitness Trainer,Group Fitness Instructor,Nutrition; Fitness Planning; Personal Training,YouTube: Workout Plans; Udemy: Nutrition
+Creative,Video Editor,YouTube Content Editor,Graphic Design; Storytelling; Editing Software,YouTube: Video Tutorials; Coursera: Video Editing; Udemy: Film Editing
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Employee Relations; Compliance,LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Sports,Sports Official,Umpire,Fair Play; Communication; Rule Enforcement,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Finance,Auditor,External Auditor,Compliance; Risk Assessment; Internal Controls; Report Writing,Udemy: Internal Controls; edX: Financial Auditing; Coursera: Auditing
+Trades,Welder,Pipe Welder,Safety; Welding Techniques; Blueprint Reading,Udemy: Blueprint Reading; Coursera: Welding Techniques
+Sports,Fitness Trainer,Group Fitness Instructor,Fitness Planning; Personal Training; Nutrition,Udemy: Nutrition; YouTube: Workout Plans
+Marketing,Market Research Analyst,Data Analyst,Data Analysis; Survey Design; Reporting,Udemy: Survey Design; Coursera: Market Research
+Sports,Sports Official,Umpire,Fair Play; Rule Enforcement; Communication,Udemy: Rules and Regulations; YouTube: Referee Training
+Healthcare,Pharmacist,Retail Pharmacist,Prescription Management; Pharmacology; Drug Interaction; Regulatory Knowledge,Udemy: Pharmacology; edX: Pharmacy Practice; Coursera: Drug Commercialization
+Marketing,Digital Marketer,PPC Specialist,SEO; Content Marketing; Social Media; Google Analytics,Udemy: SEO Training; Google Digital Garage
+Business,Consultant,Management Consultant,Industry Knowledge; Problem Solving; Communication,Udemy: Problem Solving; Coursera: Consulting Fundamentals
+IT,Software Developer,Full Stack Developer,Agile Methodologies; Version Control; API Design; Programming; Debugging,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp
+IT,AI Engineer,Deep Learning Engineer,Python; Computer Vision; PyTorch; Neural Networks; TensorFlow,edX: Artificial Intelligence; Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone
+Trades,Carpenter,Rough Carpenter,Woodworking; Blueprint Reading; Measuring,YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+Trades,Carpenter,Rough Carpenter,Measuring; Woodworking; Blueprint Reading,YouTube: Carpentry Tutorials; Coursera: Carpentry Skills
+Creative,Animator,2D Animator,Animation Software; Storytelling; Creativity,edX: Digital Media; Coursera: Animation Basics
+Trades,Mechanic,Auto Mechanic,Diagnostics; Auto Repair; Tool Use,YouTube: Mechanic Tips; Coursera: Auto Repair; Udemy: Diagnostic Tools
+IT,Cloud Computing,Cloud Engineer,Azure; Kubernetes; Terraform; CI/CD,Coursera: Cloud Computing Basics; Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect
+Education,Teacher,Elementary Teacher,Lesson Planning; Curriculum Development; Classroom Management; Student Assessment,Coursera: Teaching Strategies; Udemy: Classroom Management
+Trades,Welder,Pipe Welder,Safety; Blueprint Reading; Welding Techniques,edX: Welding Safety; Coursera: Welding Techniques
+Healthcare,Nurse,Nurse Practitioner,BLS; Patient Care; Medication Administration; Compassion; Monitoring,Coursera: Nursing Fundamentals; Udemy: Nursing Skills
+Sports,Athlete,Professional Athlete,Teamwork; Discipline; Physical Fitness,YouTube: Fitness Motivation; Coursera: Sports Science; Udemy: Physical Training
+Finance,Financial Planner,Wealth Manager,Investment Strategies; Retirement Planning; Portfolio Management,Coursera: Retirement Planning; edX: Portfolio Management; Udemy: Wealth Management
+Marketing,Digital Marketer,Content Marketer,Content Marketing; Social Media; SEO; Google Analytics,Udemy: SEO Training; Google Digital Garage; Coursera: Digital Marketing
+Finance,Auditor,Internal Auditor,Report Writing; Internal Controls; Risk Assessment; Compliance,Coursera: Auditing; edX: Financial Auditing
+Finance,Financial Planner,Retirement Planner,Retirement Planning; Portfolio Management; Investment Strategies,edX: Portfolio Management; Udemy: Wealth Management; Coursera: Retirement Planning
+Finance,Financial Analyst,Budget Analyst,Excel; Risk Management; Financial Modeling; Data Analysis; Accounting,Coursera: Financial Markets; edX: Investment Management
+Sports,Fitness Trainer,Group Fitness Instructor,Fitness Planning; Personal Training; Nutrition,Udemy: Nutrition; YouTube: Workout Plans
+Sports,Sports Official,Umpire,Fair Play; Communication; Rule Enforcement,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Marketing,Digital Marketer,SEO Specialist,Google Analytics; Social Media; SEO; Content Marketing,Google Digital Garage; Udemy: SEO Training
+Creative,Animator,3D Animator,Creativity; Animation Software; Storytelling,edX: Digital Media; Udemy: 3D Animation
+IT,Blockchain,Blockchain Developer,Decentralized Apps; Solidity; Consensus Algorithms; Cryptography; Smart Contracts,edX: Blockchain for Business; Coursera: Blockchain Basics
+Finance,Financial Analyst,Risk Analyst,Excel; Financial Modeling; Accounting; Risk Management,edX: Investment Management; Udemy: Excel for Finance; Coursera: Financial Markets
+Finance,Auditor,External Auditor,Risk Assessment; Compliance; Report Writing; Internal Controls,Coursera: Auditing; Udemy: Internal Controls; edX: Financial Auditing
+IT,Data Scientist,NLP Specialist,Data Visualization; Machine Learning; Big Data; Statistics,edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+Business,HR Specialist,Employee Relations Specialist,Employee Relations; Recruitment; Compliance,Coursera: HR Management; Udemy: Recruitment; LinkedIn Learning: Employee Relations
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,YouTube: Photography Tips; Coursera: Photography
+Creative,Graphic Designer,Brand Designer,Creativity; Adobe Illustrator; Adobe Photoshop; Branding,Udemy: Adobe Photoshop; LinkedIn Learning: Branding; Coursera: Graphic Design
+Trades,HVAC Technician,Maintenance Technician,Maintenance; Installation; Troubleshooting,YouTube: HVAC Tutorials; Udemy: HVAC Installation
+Finance,Financial Analyst,Investment Analyst,Accounting; Financial Modeling; Excel; Data Analysis; Risk Management,edX: Investment Management; Coursera: Financial Markets; Udemy: Excel for Finance
+Creative,Graphic Designer,Brand Designer,Adobe Photoshop; Branding; Creativity; Adobe Illustrator,Udemy: Adobe Photoshop; Coursera: Graphic Design
+IT,Cloud Computing,Cloud Engineer,Azure; CI/CD; Terraform; AWS,Coursera: Cloud Computing Basics; Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect
+Education,Instructional Designer,Curriculum Developer,Storyboarding; Assessment Design; E-learning Tools,edX: Curriculum Development; Coursera: E-learning Design; Udemy: Instructional Design
+Business,Consultant,Management Consultant,Industry Knowledge; Communication; Problem Solving,Udemy: Problem Solving; LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Trades,HVAC Technician,Maintenance Technician,Troubleshooting; Installation; Maintenance,YouTube: HVAC Tutorials; Udemy: HVAC Installation; Coursera: HVAC Basics
+Trades,HVAC Technician,Maintenance Technician,Maintenance; Troubleshooting; Installation,Udemy: HVAC Installation; YouTube: HVAC Tutorials
+Education,Instructional Designer,E-learning Designer,Storyboarding; E-learning Tools; Assessment Design,edX: Curriculum Development; Udemy: Instructional Design
+Marketing,Influencer,Content Creator,Content Creation; Audience Engagement; Social Media,Udemy: Social Media Marketing; Instagram for Business
+IT,Software Developer,DevOps Engineer,Debugging; API Design; Programming; Problem Solving; Agile Methodologies; Version Control,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,Udemy: Lighting Techniques; Coursera: Photography; YouTube: Photography Tips
+IT,Software Developer,Full Stack Developer,Debugging; Agile Methodologies; Programming; Version Control,Coursera: Python for Everybody; Udemy: The Complete Web Developer Bootcamp; FreeCodeCamp: Responsive Web Design
+Healthcare,Doctor,General Practitioner,Diagnosis; Communication; Medical Knowledge; Surgery; Patient Care; Emergency Response,Khan Academy: Health & Medicine; Medscape: Clinical Updates; Coursera: Anatomy Specialization
+Trades,Mechanic,Diesel Mechanic,Auto Repair; Diagnostics; Tool Use,Udemy: Diagnostic Tools; YouTube: Mechanic Tips
+IT,AI Engineer,Deep Learning Engineer,Deep Learning; PyTorch; Neural Networks; TensorFlow,Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+IT,Cybersecurity,Ethical Hacker,Ethical Hacking; Incident Response; Network Security; Firewall Management; Forensics,Cybrary: Cybersecurity Fundamentals; Coursera: IBM Cybersecurity Analyst; Udemy: Ethical Hacking
+Education,Teacher,High School Teacher,Student Assessment; Lesson Planning; Curriculum Development; Classroom Management,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+Sports,Fitness Trainer,Group Fitness Instructor,Nutrition; Fitness Planning; Personal Training,YouTube: Workout Plans; Coursera: Personal Training
+Trades,Plumber,Commercial Plumber,Repair; Blueprint Reading; Pipefitting,Udemy: Pipefitting; Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Education,Education Technologist,EdTech Specialist,Data Analysis; EdTech Tools; Learning Management Systems,edX: Educational Technology; Coursera: EdTech Tools; Udemy: Learning Management Systems
+Business,Consultant,Management Consultant,Industry Knowledge; Communication; Problem Solving,LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Trades,HVAC Technician,Maintenance Technician,Troubleshooting; Maintenance; Installation,Coursera: HVAC Basics; Udemy: HVAC Installation; YouTube: HVAC Tutorials
+Education,Teacher,High School Teacher,Classroom Management; Curriculum Development; Student Assessment; Lesson Planning,Coursera: Teaching Strategies; edX: Education; Udemy: Classroom Management
+Education,Professor,Assistant Professor,Publication; Research; Academic Writing; Teaching,Coursera: Academic Writing; edX: Higher Education
+Marketing,Brand Manager,Corporate Brand Manager,Marketing; Communication; Brand Strategy,LinkedIn Learning: Communication; Coursera: Brand Strategy
+IT,Blockchain,Blockchain Developer,Cryptography; Consensus Algorithms; Smart Contracts; Solidity,edX: Blockchain for Business; Coursera: Blockchain Basics; Udemy: Ethereum and Solidity
+IT,Software Developer,Frontend Developer,Problem Solving; Agile Methodologies; Version Control; Programming; Debugging,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design
+Trades,Carpenter,Finish Carpenter,Woodworking; Blueprint Reading; Measuring,Coursera: Carpentry Skills; YouTube: Carpentry Tutorials
+Marketing,Digital Marketer,SEO Specialist,Social Media; SEO; Google Analytics; Content Marketing,Google Digital Garage; Udemy: SEO Training; Coursera: Digital Marketing
+Healthcare,Doctor,General Practitioner,Diagnosis; Patient Care; Medical Knowledge; Surgery,Medscape: Clinical Updates; Coursera: Anatomy Specialization; Khan Academy: Health & Medicine
+Business,Consultant,Strategy Consultant,Problem Solving; Communication; Industry Knowledge,Udemy: Problem Solving; LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; Data Analysis; EdTech Tools,Udemy: Learning Management Systems; edX: Educational Technology
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; Data Analysis; EdTech Tools,Coursera: EdTech Tools; Udemy: Learning Management Systems; edX: Educational Technology
+Trades,Carpenter,Finish Carpenter,Woodworking; Blueprint Reading; Measuring,Coursera: Carpentry Skills; Udemy: Woodworking; YouTube: Carpentry Tutorials
+Business,Project Manager,Agile Project Manager,Project Planning; Team Leadership; Risk Management,Udemy: Agile Methodologies; Coursera: Project Management; edX: Risk Management
+Sports,Sports Official,Umpire,Rule Enforcement; Fair Play; Communication,Udemy: Rules and Regulations; YouTube: Referee Training
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Equipment Operation; Lab Techniques; Sample Analysis,Coursera: Medical Laboratory; Udemy: Radiology Technician
+Sports,Sports Analyst,Game Analyst,Communication; Data Analysis; Game Analysis,Udemy: Data Analysis; edX: Sports Management; Coursera: Sports Analytics
+Marketing,Digital Marketer,PPC Specialist,Content Marketing; Google Analytics; SEO; Social Media,Coursera: Digital Marketing; Google Digital Garage
+Business,Project Manager,Waterfall Project Manager,Project Planning; Risk Management; Team Leadership,edX: Risk Management; Coursera: Project Management; Udemy: Agile Methodologies
+IT,Software Developer,Mobile App Developer,API Design; Debugging; Version Control; Agile Methodologies; Problem Solving; Programming,Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Business,HR Specialist,Recruitment Specialist,Compliance; Employee Relations; Recruitment,Udemy: Recruitment; LinkedIn Learning: Employee Relations; Coursera: HR Management
+Healthcare,Doctor,Psychiatrist,Surgery; Medical Knowledge; Diagnosis; Patient Care,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization; Medscape: Clinical Updates
+Marketing,Public Relations Specialist,Crisis Management,Crisis Management; Communication; Media Relations,Udemy: Crisis Management; Coursera: PR Basics
+IT,Blockchain,Smart Contract Developer,Smart Contracts; Solidity; Decentralized Apps; Consensus Algorithms,edX: Blockchain for Business; Coursera: Blockchain Basics; Udemy: Ethereum and Solidity
+Education,Instructional Designer,Curriculum Developer,E-learning Tools; Storyboarding; Assessment Design,edX: Curriculum Development; Coursera: E-learning Design
+Finance,Financial Analyst,Risk Analyst,Excel; Accounting; Risk Management; Financial Modeling,edX: Investment Management; Udemy: Excel for Finance
+Education,Teacher,High School Teacher,Curriculum Development; Lesson Planning; Student Assessment; Classroom Management,Coursera: Teaching Strategies; Udemy: Classroom Management
+Finance,Trader,Stock Trader,Trading Platforms; Market Analysis; Risk Management,Investopedia: Stock Market; Udemy: Forex Trading; Coursera: Trading Basics
+Trades,Plumber,Residential Plumber,Repair; Blueprint Reading; Pipefitting,Coursera: Plumbing Basics; Udemy: Pipefitting; YouTube: Plumbing Tips
+Education,Professor,Assistant Professor,Publication; Research; Teaching; Academic Writing,Coursera: Academic Writing; edX: Higher Education; Udemy: Research Methods
+Sports,Fitness Trainer,Group Fitness Instructor,Personal Training; Fitness Planning; Nutrition,Coursera: Personal Training; YouTube: Workout Plans; Udemy: Nutrition
+Sports,Athlete,Amateur Athlete,Discipline; Teamwork; Physical Fitness,Udemy: Physical Training; YouTube: Fitness Motivation
+Healthcare,Doctor,Surgeon,Emergency Response; Communication; Medical Knowledge; Surgery; Diagnosis,Medscape: Clinical Updates; Coursera: Anatomy Specialization
+IT,AI Engineer,Deep Learning Engineer,Neural Networks; Python; Deep Learning; Computer Vision,Udacity: Deep Learning Nanodegree; Coursera: AI For Everyone
+Creative,Writer,Copywriter,SEO; Editing; Writing; Research,edX: Technical Writing; Udemy: Content Writing; Coursera: Writing Skills
+Business,Entrepreneur,Tech Startup Founder,Business Strategy; Leadership; Fundraising,Coursera: Entrepreneurship; Udemy: Startup Strategies
+Education,Counselor,Academic Counselor,Problem Solving; Active Listening; Advising; Empathy,Coursera: Counseling Skills; Udemy: Career Counseling
+Marketing,Public Relations Specialist,Crisis Management,Communication; Media Relations; Crisis Management,Udemy: Crisis Management; Coursera: PR Basics
+Healthcare,Nurse,Registered Nurse,Compassion; Monitoring; Patient Care; Medication Administration,edX: Patient Care; Udemy: Nursing Skills
+Trades,Electrician,Residential Electrician,Troubleshooting; Safety Standards; Wiring,Udemy: Residential Wiring; Coursera: Electrical Fundamentals; edX: Electrical Safety
+Sports,Coach,Head Coach,Training; Motivation; Strategy,Udemy: Sports Strategy; Coursera: Coaching Skills
+Healthcare,Medical Technician,Lab Technician,Equipment Operation; Sample Analysis; Safety Protocols; Lab Techniques,edX: Health Technology; Udemy: Radiology Technician; Coursera: Medical Laboratory
+Healthcare,Pharmacist,Retail Pharmacist,Pharmacology; Drug Interaction; Regulatory Knowledge; Prescription Management,edX: Pharmacy Practice; Udemy: Pharmacology; Coursera: Drug Commercialization
+Marketing,Market Research Analyst,Data Analyst,Data Analysis; Reporting; Survey Design,edX: Consumer Behavior; Coursera: Market Research; Udemy: Survey Design
+Education,Education Technologist,EdTech Specialist,EdTech Tools; Learning Management Systems; Data Analysis,Udemy: Learning Management Systems; edX: Educational Technology
+Healthcare,Doctor,Psychiatrist,Patient Care; Diagnosis; Communication; Surgery,Khan Academy: Health & Medicine; Medscape: Clinical Updates
+Business,Project Manager,Agile Project Manager,Team Leadership; Risk Management; Project Planning,edX: Risk Management; Coursera: Project Management; Udemy: Agile Methodologies
+Healthcare,Doctor,Psychiatrist,Communication; Surgery; Medical Knowledge; Emergency Response,Khan Academy: Health & Medicine; Coursera: Anatomy Specialization
+Creative,Animator,2D Animator,Storytelling; Creativity; Animation Software,Coursera: Animation Basics; edX: Digital Media; Udemy: 3D Animation
+Education,Counselor,Academic Counselor,Active Listening; Advising; Problem Solving; Empathy,Udemy: Career Counseling; Coursera: Counseling Skills
+Marketing,Brand Manager,Product Brand Manager,Communication; Marketing; Brand Strategy,Udemy: Marketing; Coursera: Brand Strategy
+Education,Professor,Full Professor,Publication; Teaching; Academic Writing; Research,edX: Higher Education; Udemy: Research Methods; Coursera: Academic Writing
+Trades,Plumber,Commercial Plumber,Repair; Pipefitting; Blueprint Reading,Udemy: Pipefitting; Coursera: Plumbing Basics; YouTube: Plumbing Tips
+Finance,Financial Planner,Estate Planner,Investment Strategies; Portfolio Management; Retirement Planning,edX: Portfolio Management; Udemy: Wealth Management
+IT,Data Scientist,AI Engineer,Data Visualization; Statistics; Machine Learning; Data Wrangling,edX: Data Science MicroMasters; Udacity: Machine Learning Engineer Nanodegree
+IT,AI Engineer,Deep Learning Engineer,PyTorch; Neural Networks; Computer Vision; Deep Learning; Python,Udacity: Deep Learning Nanodegree; edX: Artificial Intelligence
+Finance,Accountant,Tax Accountant,Tax Preparation; Accounting Software; Auditing; Bookkeeping,Udemy: Tax Preparation; edX: Financial Accounting; Coursera: Accounting Basics
+IT,Blockchain,Smart Contract Developer,Decentralized Apps; Consensus Algorithms; Cryptography; Solidity; Smart Contracts,edX: Blockchain for Business; Udemy: Ethereum and Solidity
+Business,Project Manager,Waterfall Project Manager,Team Leadership; Project Planning; Risk Management,Coursera: Project Management; Udemy: Agile Methodologies; edX: Risk Management
+IT,Cloud Computing,Site Reliability Engineer,Terraform; Azure; AWS; CI/CD,Udemy: Kubernetes for Beginners; AWS Training: Solutions Architect
+Education,Teacher,Special Education Teacher,Curriculum Development; Student Assessment; Classroom Management; Lesson Planning,Udemy: Classroom Management; edX: Education
+IT,Software Developer,Backend Developer,Problem Solving; API Design; Programming; Debugging,FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp
+Creative,Photographer,Event Photographer,Editing; Lighting; Camera Operation,Coursera: Photography; YouTube: Photography Tips; Udemy: Lighting Techniques
+Creative,Photographer,Portrait Photographer,Camera Operation; Lighting; Editing,Udemy: Lighting Techniques; YouTube: Photography Tips; Coursera: Photography
+Healthcare,Doctor,General Practitioner,Emergency Response; Patient Care; Surgery; Communication,Coursera: Anatomy Specialization; Medscape: Clinical Updates; Khan Academy: Health & Medicine
+Healthcare,Medical Technician,Lab Technician,Safety Protocols; Sample Analysis; Lab Techniques; Equipment Operation,Udemy: Radiology Technician; edX: Health Technology
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,LinkedIn Learning: Communication; Coursera: Brand Strategy; Udemy: Marketing
+Marketing,Digital Marketer,SEO Specialist,Google Analytics; Content Marketing; SEO; Social Media,Google Digital Garage; Udemy: SEO Training; Coursera: Digital Marketing
+Trades,Mechanic,Auto Mechanic,Tool Use; Auto Repair; Diagnostics,Udemy: Diagnostic Tools; Coursera: Auto Repair
+Trades,Carpenter,Rough Carpenter,Measuring; Blueprint Reading; Woodworking,Coursera: Carpentry Skills; Udemy: Woodworking; YouTube: Carpentry Tutorials
+Trades,Carpenter,Finish Carpenter,Blueprint Reading; Woodworking; Measuring,Coursera: Carpentry Skills; Udemy: Woodworking; YouTube: Carpentry Tutorials
+Education,Teacher,Special Education Teacher,Classroom Management; Curriculum Development; Lesson Planning; Student Assessment,edX: Education; Coursera: Teaching Strategies
+Creative,Photographer,Event Photographer,Lighting; Camera Operation; Editing,YouTube: Photography Tips; Coursera: Photography
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,Coursera: Electrical Fundamentals; edX: Electrical Safety; Udemy: Residential Wiring
+Business,Consultant,Strategy Consultant,Problem Solving; Communication; Industry Knowledge,LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals; Udemy: Problem Solving
+IT,Data Scientist,Machine Learning Engineer,Big Data; Python; Data Wrangling; Machine Learning; Data Visualization; Statistics,edX: Data Science MicroMasters; Coursera: Data Science Specialization; Udacity: Machine Learning Engineer Nanodegree
+Education,Counselor,Academic Counselor,Advising; Empathy; Active Listening; Problem Solving,Coursera: Counseling Skills; edX: Psychology
+IT,Cybersecurity,Security Engineer,Firewall Management; Risk Assessment; Network Security; Ethical Hacking,Cybrary: Cybersecurity Fundamentals; Coursera: IBM Cybersecurity Analyst
+IT,Blockchain,Blockchain Developer,Cryptography; Smart Contracts; Solidity; Decentralized Apps; Consensus Algorithms,edX: Blockchain for Business; Coursera: Blockchain Basics
+Sports,Sports Official,Referee,Rule Enforcement; Communication; Fair Play,YouTube: Referee Training; Coursera: Sports Officiating; Udemy: Rules and Regulations
+Finance,Auditor,External Auditor,Internal Controls; Report Writing; Compliance; Risk Assessment,edX: Financial Auditing; Coursera: Auditing; Udemy: Internal Controls
+Healthcare,Therapist,Physical Therapist,Patient Care; Rehabilitation; Communication; Therapeutic Techniques,edX: Rehabilitation Sciences; Udemy: Speech Therapy
+Trades,Welder,Structural Welder,Welding Techniques; Safety; Blueprint Reading,Udemy: Blueprint Reading; edX: Welding Safety
+Marketing,Digital Marketer,Content Marketer,Content Marketing; SEO; Social Media; Google Analytics,Udemy: SEO Training; Google Digital Garage; Coursera: Digital Marketing
+Sports,Sports Analyst,Data Analyst,Communication; Game Analysis; Data Analysis,Coursera: Sports Analytics; Udemy: Data Analysis; edX: Sports Management
+Creative,Animator,3D Animator,Animation Software; Storytelling; Creativity,Coursera: Animation Basics; Udemy: 3D Animation; edX: Digital Media
+IT,Software Developer,Frontend Developer,API Design; Debugging; Problem Solving; Agile Methodologies; Programming; Version Control,Udemy: The Complete Web Developer Bootcamp; Coursera: Python for Everybody
+Trades,Carpenter,Rough Carpenter,Woodworking; Measuring; Blueprint Reading,Udemy: Woodworking; Coursera: Carpentry Skills; YouTube: Carpentry Tutorials
+Finance,Trader,Stock Trader,Trading Platforms; Market Analysis; Risk Management,Investopedia: Stock Market; Coursera: Trading Basics; Udemy: Forex Trading
+Sports,Coach,Assistant Coach,Training; Motivation; Strategy,Coursera: Coaching Skills; Udemy: Sports Strategy; YouTube: Motivation Techniques
+Sports,Athlete,Professional Athlete,Discipline; Physical Fitness; Teamwork,YouTube: Fitness Motivation; Udemy: Physical Training
+Marketing,Market Research Analyst,Data Analyst,Reporting; Data Analysis; Survey Design,edX: Consumer Behavior; Udemy: Survey Design; Coursera: Market Research
+Creative,Animator,2D Animator,Animation Software; Storytelling; Creativity,edX: Digital Media; Coursera: Animation Basics
+Business,Project Manager,Waterfall Project Manager,Team Leadership; Project Planning; Risk Management,edX: Risk Management; Udemy: Agile Methodologies; Coursera: Project Management
+Business,Business Analyst,Process Analyst,Process Improvement; Stakeholder Management; Requirement Gathering,Coursera: Business Analysis; edX: Systems Analysis
+Trades,Welder,Pipe Welder,Safety; Blueprint Reading; Welding Techniques,Coursera: Welding Techniques; Udemy: Blueprint Reading
+Finance,Financial Analyst,Risk Analyst,Accounting; Data Analysis; Risk Management; Excel,Udemy: Excel for Finance; Coursera: Financial Markets
+Sports,Fitness Trainer,Group Fitness Instructor,Fitness Planning; Nutrition; Personal Training,Udemy: Nutrition; Coursera: Personal Training
+Business,Project Manager,Agile Project Manager,Project Planning; Team Leadership; Risk Management,Udemy: Agile Methodologies; Coursera: Project Management
+Creative,Photographer,Portrait Photographer,Lighting; Editing; Camera Operation,Coursera: Photography; YouTube: Photography Tips
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,edX: Consumer Behavior; Coursera: Market Research
+Education,Education Technologist,Learning Management System Admin,EdTech Tools; Data Analysis; Learning Management Systems,edX: Educational Technology; Coursera: EdTech Tools
+Education,Instructional Designer,E-learning Designer,E-learning Tools; Assessment Design; Storyboarding,edX: Curriculum Development; Udemy: Instructional Design
+Education,Counselor,Academic Counselor,Problem Solving; Empathy; Active Listening; Advising,edX: Psychology; Udemy: Career Counseling
+Healthcare,Pharmacist,Retail Pharmacist,Drug Interaction; Prescription Management; Pharmacology; Regulatory Knowledge,edX: Pharmacy Practice; Udemy: Pharmacology; Coursera: Drug Commercialization
+IT,Software Developer,Mobile App Developer,Agile Methodologies; Version Control; API Design; Problem Solving,FreeCodeCamp: Responsive Web Design; Coursera: Python for Everybody; Udemy: The Complete Web Developer Bootcamp
+Marketing,Public Relations Specialist,Media Relations,Media Relations; Communication; Crisis Management,LinkedIn Learning: Media Relations; Coursera: PR Basics; Udemy: Crisis Management
+IT,Data Scientist,AI Engineer,Machine Learning; Python; Data Wrangling; Data Visualization,Coursera: Data Science Specialization; edX: Data Science MicroMasters
+Healthcare,Pharmacist,Clinical Pharmacist,Pharmacology; Regulatory Knowledge; Prescription Management; Drug Interaction,edX: Pharmacy Practice; Coursera: Drug Commercialization
+Finance,Financial Planner,Estate Planner,Retirement Planning; Investment Strategies; Portfolio Management,edX: Portfolio Management; Coursera: Retirement Planning
+Education,Counselor,Career Counselor,Problem Solving; Empathy; Active Listening; Advising,Coursera: Counseling Skills; edX: Psychology
+Business,HR Specialist,Employee Relations Specialist,Employee Relations; Recruitment; Compliance,Coursera: HR Management; LinkedIn Learning: Employee Relations
+Trades,Mechanic,Auto Mechanic,Tool Use; Auto Repair; Diagnostics,Udemy: Diagnostic Tools; YouTube: Mechanic Tips
+Sports,Sports Official,Referee,Fair Play; Rule Enforcement; Communication,Udemy: Rules and Regulations; YouTube: Referee Training; Coursera: Sports Officiating
+Sports,Sports Official,Referee,Rule Enforcement; Fair Play; Communication,Udemy: Rules and Regulations; Coursera: Sports Officiating; YouTube: Referee Training
+Creative,Graphic Designer,Brand Designer,Adobe Illustrator; Adobe Photoshop; Creativity; Branding,Coursera: Graphic Design; LinkedIn Learning: Branding; Udemy: Adobe Photoshop
+Marketing,Market Research Analyst,Consumer Insights Analyst,Survey Design; Reporting; Data Analysis,Udemy: Survey Design; Coursera: Market Research; edX: Consumer Behavior
+Creative,Photographer,Event Photographer,Editing; Lighting; Camera Operation,YouTube: Photography Tips; Udemy: Lighting Techniques; Coursera: Photography
+Marketing,Influencer,Content Creator,Social Media; Content Creation; Audience Engagement,Instagram for Business; Udemy: Social Media Marketing; YouTube Creator Academy
+Trades,Welder,Structural Welder,Safety; Welding Techniques; Blueprint Reading,Coursera: Welding Techniques; edX: Welding Safety
+Creative,Video Editor,YouTube Content Editor,Storytelling; Graphic Design; Editing Software,YouTube: Video Tutorials; Udemy: Film Editing
+Education,Counselor,Academic Counselor,Empathy; Advising; Problem Solving; Active Listening,Coursera: Counseling Skills; Udemy: Career Counseling; edX: Psychology
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,LinkedIn Learning: Communication; Udemy: Marketing
+Marketing,Brand Manager,Corporate Brand Manager,Communication; Brand Strategy; Marketing,LinkedIn Learning: Communication; Udemy: Marketing; Coursera: Brand Strategy
+Marketing,Public Relations Specialist,Crisis Management,Crisis Management; Media Relations; Communication,Coursera: PR Basics; LinkedIn Learning: Media Relations
+Education,Counselor,Academic Counselor,Advising; Problem Solving; Active Listening; Empathy,Coursera: Counseling Skills; Udemy: Career Counseling; edX: Psychology
+Education,Professor,Associate Professor,Teaching; Academic Writing; Publication; Research,Coursera: Academic Writing; edX: Higher Education; Udemy: Research Methods
+IT,Software Developer,Backend Developer,Version Control; Problem Solving; Debugging; Programming; API Design; Agile Methodologies,Coursera: Python for Everybody; FreeCodeCamp: Responsive Web Design
+Healthcare,Nurse,Registered Nurse,Monitoring; Patient Care; Compassion; BLS,Coursera: Nursing Fundamentals; Udemy: Nursing Skills; edX: Patient Care
+Creative,Writer,Copywriter,SEO; Writing; Editing; Research,Coursera: Writing Skills; edX: Technical Writing
+Marketing,Brand Manager,Corporate Brand Manager,Brand Strategy; Communication; Marketing,LinkedIn Learning: Communication; Coursera: Brand Strategy; Udemy: Marketing
+Trades,Carpenter,Finish Carpenter,Measuring; Woodworking; Blueprint Reading,Udemy: Woodworking; Coursera: Carpentry Skills; YouTube: Carpentry Tutorials
+Education,Teacher,High School Teacher,Lesson Planning; Classroom Management; Curriculum Development; Student Assessment,edX: Education; Coursera: Teaching Strategies
+Business,Consultant,Strategy Consultant,Problem Solving; Industry Knowledge; Communication,LinkedIn Learning: Industry Insights; Udemy: Problem Solving; Coursera: Consulting Fundamentals
+IT,Cloud Computing,Cloud Architect,Azure; Terraform; AWS; Kubernetes; Docker; CI/CD,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Trades,Plumber,Residential Plumber,Repair; Blueprint Reading; Pipefitting,YouTube: Plumbing Tips; Udemy: Pipefitting
+Education,Counselor,Academic Counselor,Advising; Problem Solving; Active Listening; Empathy,Coursera: Counseling Skills; edX: Psychology; Udemy: Career Counseling
+Finance,Accountant,Forensic Accountant,Bookkeeping; Auditing; Accounting Software; Tax Preparation,Udemy: Tax Preparation; edX: Financial Accounting
+Sports,Fitness Trainer,Personal Trainer,Fitness Planning; Nutrition; Personal Training,Coursera: Personal Training; YouTube: Workout Plans; Udemy: Nutrition
+Business,Business Analyst,Systems Analyst,Process Improvement; Requirement Gathering; Stakeholder Management,edX: Systems Analysis; Udemy: Process Improvement; Coursera: Business Analysis
+Marketing,Market Research Analyst,Consumer Insights Analyst,Survey Design; Data Analysis; Reporting,Udemy: Survey Design; edX: Consumer Behavior
+Healthcare,Nurse,Nurse Anesthetist,BLS; Monitoring; Medication Administration; Compassion; Patient Care,edX: Patient Care; Udemy: Nursing Skills
+Healthcare,Medical Technician,Radiology Technician,Safety Protocols; Equipment Operation; Lab Techniques; Sample Analysis,edX: Health Technology; Udemy: Radiology Technician
+Business,Business Analyst,Process Analyst,Stakeholder Management; Requirement Gathering; Process Improvement,Coursera: Business Analysis; edX: Systems Analysis
+Trades,Welder,Pipe Welder,Blueprint Reading; Welding Techniques; Safety,Udemy: Blueprint Reading; Coursera: Welding Techniques; edX: Welding Safety
+Business,Project Manager,Waterfall Project Manager,Project Planning; Risk Management; Team Leadership,edX: Risk Management; Coursera: Project Management
+Education,Education Technologist,EdTech Specialist,Learning Management Systems; Data Analysis; EdTech Tools,Coursera: EdTech Tools; Udemy: Learning Management Systems
+Trades,Welder,Structural Welder,Safety; Blueprint Reading; Welding Techniques,edX: Welding Safety; Coursera: Welding Techniques; Udemy: Blueprint Reading
+Business,Project Manager,Agile Project Manager,Project Planning; Team Leadership; Risk Management,Coursera: Project Management; edX: Risk Management
+Business,HR Specialist,Recruitment Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; LinkedIn Learning: Employee Relations; Udemy: Recruitment
+Healthcare,Therapist,Occupational Therapist,Therapeutic Techniques; Patient Care; Rehabilitation; Communication,Coursera: Physical Therapy; Udemy: Speech Therapy
+Finance,Financial Planner,Retirement Planner,Portfolio Management; Retirement Planning; Investment Strategies,edX: Portfolio Management; Coursera: Retirement Planning
+Business,Entrepreneur,Tech Startup Founder,Business Strategy; Fundraising; Leadership,Udemy: Startup Strategies; edX: Business Management
+Sports,Athlete,Amateur Athlete,Teamwork; Discipline; Physical Fitness,Udemy: Physical Training; YouTube: Fitness Motivation; Coursera: Sports Science
+Business,Entrepreneur,Social Entrepreneur,Business Strategy; Leadership; Fundraising,Coursera: Entrepreneurship; edX: Business Management
+Business,Entrepreneur,Tech Startup Founder,Business Strategy; Leadership; Fundraising,edX: Business Management; Coursera: Entrepreneurship
+Business,Consultant,Management Consultant,Communication; Industry Knowledge; Problem Solving,Udemy: Problem Solving; LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals
+Healthcare,Therapist,Occupational Therapist,Communication; Patient Care; Rehabilitation; Therapeutic Techniques,edX: Rehabilitation Sciences; Coursera: Physical Therapy
+Creative,Photographer,Portrait Photographer,Camera Operation; Editing; Lighting,YouTube: Photography Tips; Coursera: Photography
+Business,HR Specialist,Recruitment Specialist,Recruitment; Compliance; Employee Relations,Coursera: HR Management; LinkedIn Learning: Employee Relations
+Marketing,Brand Manager,Product Brand Manager,Communication; Brand Strategy; Marketing,Coursera: Brand Strategy; LinkedIn Learning: Communication; Udemy: Marketing
+Healthcare,Nurse,Nurse Anesthetist,Compassion; Monitoring; Patient Care; BLS; Medication Administration,edX: Patient Care; Coursera: Nursing Fundamentals; Udemy: Nursing Skills
+Trades,HVAC Technician,Installation Technician,Maintenance; Installation; Troubleshooting,Udemy: HVAC Installation; Coursera: HVAC Basics; YouTube: HVAC Tutorials
+Business,Entrepreneur,Small Business Owner,Fundraising; Leadership; Business Strategy,Coursera: Entrepreneurship; Udemy: Startup Strategies; edX: Business Management
+IT,Blockchain,Smart Contract Developer,Decentralized Apps; Solidity; Consensus Algorithms; Cryptography; Smart Contracts,edX: Blockchain for Business; Udemy: Ethereum and Solidity
+Creative,Animator,2D Animator,Creativity; Animation Software; Storytelling,edX: Digital Media; Coursera: Animation Basics
+Education,Education Technologist,Learning Management System Admin,Learning Management Systems; Data Analysis; EdTech Tools,Coursera: EdTech Tools; edX: Educational Technology
+Business,Consultant,Strategy Consultant,Communication; Problem Solving; Industry Knowledge,LinkedIn Learning: Industry Insights; Coursera: Consulting Fundamentals; Udemy: Problem Solving
+IT,Software Developer,Backend Developer,Debugging; API Design; Version Control; Agile Methodologies,FreeCodeCamp: Responsive Web Design; Udemy: The Complete Web Developer Bootcamp
+Healthcare,Medical Technician,Lab Technician,Equipment Operation; Lab Techniques; Safety Protocols; Sample Analysis,Udemy: Radiology Technician; Coursera: Medical Laboratory; edX: Health Technology
+Sports,Sports Official,Referee,Communication; Fair Play; Rule Enforcement,Udemy: Rules and Regulations; YouTube: Referee Training
+Healthcare,Nurse,Nurse Anesthetist,Monitoring; Compassion; Medication Administration; BLS; Patient Care,edX: Patient Care; Coursera: Nursing Fundamentals
+Creative,Animator,3D Animator,Creativity; Storytelling; Animation Software,Udemy: 3D Animation; edX: Digital Media; Coursera: Animation Basics
+Finance,Financial Planner,Retirement Planner,Investment Strategies; Retirement Planning; Portfolio Management,edX: Portfolio Management; Udemy: Wealth Management
+IT,Cybersecurity,Security Analyst,Forensics; Incident Response; Risk Assessment; Network Security; Firewall Management,Udemy: Ethical Hacking; Coursera: IBM Cybersecurity Analyst; Cybrary: Cybersecurity Fundamentals
+Sports,Sports Official,Referee,Fair Play; Rule Enforcement; Communication,Coursera: Sports Officiating; Udemy: Rules and Regulations
+Education,Teacher,High School Teacher,Classroom Management; Curriculum Development; Student Assessment; Lesson Planning,edX: Education; Udemy: Classroom Management; Coursera: Teaching Strategies
+Sports,Athlete,Professional Athlete,Physical Fitness; Teamwork; Discipline,Coursera: Sports Science; YouTube: Fitness Motivation
+Healthcare,Medical Technician,Lab Technician,Lab Techniques; Sample Analysis; Equipment Operation; Safety Protocols,Coursera: Medical Laboratory; Udemy: Radiology Technician; edX: Health Technology
+Sports,Athlete,Professional Athlete,Discipline; Physical Fitness; Teamwork,Udemy: Physical Training; Coursera: Sports Science; YouTube: Fitness Motivation
+Trades,Electrician,Residential Electrician,Troubleshooting; Wiring; Safety Standards,edX: Electrical Safety; Coursera: Electrical Fundamentals
+Finance,Financial Analyst,Investment Analyst,Financial Modeling; Excel; Accounting; Risk Management; Data Analysis,Udemy: Excel for Finance; Coursera: Financial Markets; edX: Investment Management
+Finance,Accountant,Tax Accountant,Bookkeeping; Accounting Software; Auditing; Tax Preparation,Udemy: Tax Preparation; Coursera: Accounting Basics; edX: Financial Accounting
+IT,Cloud Computing,Cloud Engineer,AWS; Terraform; Azure; Kubernetes,Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics; AWS Training: Solutions Architect
+Finance,Financial Analyst,Risk Analyst,Accounting; Financial Modeling; Data Analysis; Excel,Udemy: Excel for Finance; edX: Investment Management
+Marketing,Market Research Analyst,Data Analyst,Survey Design; Data Analysis; Reporting,edX: Consumer Behavior; Udemy: Survey Design; Coursera: Market Research
+Business,Entrepreneur,Social Entrepreneur,Fundraising; Leadership; Business Strategy,edX: Business Management; Udemy: Startup Strategies; Coursera: Entrepreneurship
+Marketing,Public Relations Specialist,Crisis Management,Media Relations; Communication; Crisis Management,LinkedIn Learning: Media Relations; Coursera: PR Basics; Udemy: Crisis Management
+Trades,Mechanic,Auto Mechanic,Auto Repair; Tool Use; Diagnostics,Coursera: Auto Repair; YouTube: Mechanic Tips
+Trades,Plumber,Residential Plumber,Blueprint Reading; Repair; Pipefitting,Coursera: Plumbing Basics; Udemy: Pipefitting
+IT,Data Scientist,Machine Learning Engineer,Data Wrangling; Machine Learning; Data Visualization; Statistics; Big Data; Python,Coursera: Data Science Specialization; edX: Data Science MicroMasters
+Healthcare,Pharmacist,Retail Pharmacist,Prescription Management; Regulatory Knowledge; Pharmacology; Drug Interaction,edX: Pharmacy Practice; Coursera: Drug Commercialization; Udemy: Pharmacology
+Healthcare,Medical Technician,Lab Technician,Sample Analysis; Lab Techniques; Safety Protocols; Equipment Operation,Udemy: Radiology Technician; Coursera: Medical Laboratory; edX: Health Technology
+Healthcare,Pharmacist,Clinical Pharmacist,Drug Interaction; Pharmacology; Prescription Management; Regulatory Knowledge,Coursera: Drug Commercialization; edX: Pharmacy Practice
+Creative,Animator,3D Animator,Storytelling; Creativity; Animation Software,Coursera: Animation Basics; Udemy: 3D Animation
+Finance,Financial Planner,Retirement Planner,Retirement Planning; Investment Strategies; Portfolio Management,Coursera: Retirement Planning; edX: Portfolio Management
+Education,Professor,Assistant Professor,Publication; Teaching; Academic Writing; Research,Udemy: Research Methods; edX: Higher Education
+Trades,Mechanic,Auto Mechanic,Tool Use; Diagnostics; Auto Repair,YouTube: Mechanic Tips; Coursera: Auto Repair; Udemy: Diagnostic Tools
+Trades,Mechanic,Diesel Mechanic,Diagnostics; Auto Repair; Tool Use,Coursera: Auto Repair; Udemy: Diagnostic Tools
+Finance,Financial Analyst,Budget Analyst,Financial Modeling; Excel; Data Analysis; Risk Management; Accounting,edX: Investment Management; Coursera: Financial Markets
+Business,HR Specialist,Employee Relations Specialist,Compliance; Recruitment; Employee Relations,Udemy: Recruitment; LinkedIn Learning: Employee Relations; Coursera: HR Management
+Sports,Coach,Head Coach,Motivation; Training; Strategy,YouTube: Motivation Techniques; Udemy: Sports Strategy
+Business,Business Analyst,Systems Analyst,Requirement Gathering; Process Improvement; Stakeholder Management,Coursera: Business Analysis; Udemy: Process Improvement
+Marketing,Digital Marketer,SEO Specialist,SEO; Content Marketing; Social Media; Google Analytics,Google Digital Garage; Coursera: Digital Marketing; Udemy: SEO Training
+Sports,Fitness Trainer,Group Fitness Instructor,Nutrition; Personal Training; Fitness Planning,Udemy: Nutrition; Coursera: Personal Training; YouTube: Workout Plans
+Sports,Sports Official,Umpire,Communication; Fair Play; Rule Enforcement,Udemy: Rules and Regulations; Coursera: Sports Officiating; YouTube: Referee Training
+Trades,HVAC Technician,Maintenance Technician,Maintenance; Troubleshooting; Installation,Udemy: HVAC Installation; YouTube: HVAC Tutorials; Coursera: HVAC Basics
+IT,Cybersecurity,Ethical Hacker,Risk Assessment; Forensics; Firewall Management; Ethical Hacking; Incident Response; Network Security,Cybrary: Cybersecurity Fundamentals; Udemy: Ethical Hacking
+Business,Entrepreneur,Social Entrepreneur,Business Strategy; Leadership; Fundraising,Coursera: Entrepreneurship; edX: Business Management; Udemy: Startup Strategies
+Finance,Financial Planner,Estate Planner,Portfolio Management; Retirement Planning; Investment Strategies,Coursera: Retirement Planning; Udemy: Wealth Management; edX: Portfolio Management
+Finance,Trader,Forex Trader,Risk Management; Market Analysis; Trading Platforms,Udemy: Forex Trading; Coursera: Trading Basics
+Creative,Writer,Content Writer,Writing; Research; SEO; Editing,Coursera: Writing Skills; Udemy: Content Writing; edX: Technical Writing
+Business,Business Analyst,Process Analyst,Process Improvement; Stakeholder Management; Requirement Gathering,Coursera: Business Analysis; edX: Systems Analysis
+Business,Entrepreneur,Tech Startup Founder,Fundraising; Business Strategy; Leadership,Coursera: Entrepreneurship; Udemy: Startup Strategies
+Sports,Coach,Assistant Coach,Motivation; Training; Strategy,YouTube: Motivation Techniques; Udemy: Sports Strategy
+Creative,Photographer,Event Photographer,Camera Operation; Lighting; Editing,Udemy: Lighting Techniques; YouTube: Photography Tips
+Marketing,Digital Marketer,Social Media Manager,SEO; Content Marketing; Social Media; Google Analytics,Udemy: SEO Training; Google Digital Garage
+Sports,Sports Analyst,Game Analyst,Game Analysis; Communication; Data Analysis,Coursera: Sports Analytics; edX: Sports Management
+Trades,Electrician,Residential Electrician,Wiring; Troubleshooting; Safety Standards,edX: Electrical Safety; Udemy: Residential Wiring
+Marketing,Market Research Analyst,Consumer Insights Analyst,Data Analysis; Reporting; Survey Design,edX: Consumer Behavior; Coursera: Market Research; Udemy: Survey Design
+Finance,Financial Planner,Estate Planner,Investment Strategies; Portfolio Management; Retirement Planning,Coursera: Retirement Planning; Udemy: Wealth Management
+IT,Data Scientist,Data Analyst,Machine Learning; Python; Data Wrangling; Big Data; Data Visualization; Statistics,edX: Data Science MicroMasters; Coursera: Data Science Specialization; Udacity: Machine Learning Engineer Nanodegree
+IT,AI Engineer,Robotics Engineer,TensorFlow; Deep Learning; PyTorch; Neural Networks,edX: Artificial Intelligence; Coursera: AI For Everyone; Udacity: Deep Learning Nanodegree
+Sports,Coach,Head Coach,Motivation; Training; Strategy,Coursera: Coaching Skills; YouTube: Motivation Techniques; Udemy: Sports Strategy
+Finance,Auditor,External Auditor,Risk Assessment; Report Writing; Compliance; Internal Controls,Udemy: Internal Controls; Coursera: Auditing; edX: Financial Auditing
+Education,Professor,Assistant Professor,Academic Writing; Research; Teaching; Publication,Udemy: Research Methods; edX: Higher Education
+IT,Cloud Computing,Cloud Architect,AWS; Kubernetes; CI/CD; Terraform; Azure; Docker,AWS Training: Solutions Architect; Udemy: Kubernetes for Beginners; Coursera: Cloud Computing Basics
+Business,Entrepreneur,Tech Startup Founder,Leadership; Fundraising; Business Strategy,edX: Business Management; Coursera: Entrepreneurship; Udemy: Startup Strategies
+Marketing,Public Relations Specialist,Crisis Management,Media Relations; Crisis Management; Communication,Udemy: Crisis Management; LinkedIn Learning: Media Relations
+Business,HR Specialist,Employee Relations Specialist,Recruitment; Compliance; Employee Relations,Udemy: Recruitment; Coursera: HR Management
+Healthcare,Nurse,Nurse Anesthetist,Compassion; Medication Administration; Monitoring; BLS; Patient Care,Coursera: Nursing Fundamentals; Udemy: Nursing Skills; edX: Patient Care
+Trades,HVAC Technician,Installation Technician,Troubleshooting; Maintenance; Installation,Udemy: HVAC Installation; YouTube: HVAC Tutorials; Coursera: HVAC Basics
+Education,Counselor,Academic Counselor,Advising; Active Listening; Problem Solving; Empathy,Coursera: Counseling Skills; edX: Psychology; Udemy: Career Counseling
+Finance,Financial Analyst,Budget Analyst,Financial Modeling; Data Analysis; Risk Management; Excel; Accounting,Udemy: Excel for Finance; Coursera: Financial Markets
+Trades,Electrician,Residential Electrician,Safety Standards; Troubleshooting; Wiring,edX: Electrical Safety; Udemy: Residential Wiring
+Marketing,Digital Marketer,Content Marketer,Google Analytics; SEO; Social Media; Content Marketing,Udemy: SEO Training; Google Digital Garage
+Trades,Plumber,Commercial Plumber,Pipefitting; Repair; Blueprint Reading,Udemy: Pipefitting; YouTube: Plumbing Tips; Coursera: Plumbing Basics

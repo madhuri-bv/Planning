@@ -1,0 +1,51 @@
+investment_type,risk_level,expected_return,liquidity,notes
+Mutual Fund,Medium,8.0,Medium,"Diversified across assets, good for long-term growth"
+Stock,High,12.0,High,Equity investment with potential for high returns and volatility
+PPF,Low,7.5,Low,"Government-backed, tax benefits, long lock-in period"
+EPF,Low,8.5,Low,"Employee Provident Fund, stable and government-backed"
+Real Estate,Medium,9.0,Low,"Physical asset, market dependent, moderate liquidity"
+Gold,Low,6.0,High,Traditional hedge against inflation and economic uncertainty
+ETF,Medium,9.5,High,"Exchange Traded Fund, traded on stock exchanges"
+Cryptocurrency,High,15.0,High,"Highly volatile, potential for big gains and losses"
+Bonds,Low,5.0,Medium,"Fixed income securities, lower risk versus equities"
+Fixed Deposits,Low,6.5,Low,Bank deposits with fixed interest and lock-in period
+REITs,Medium,10.0,Medium,Real Estate Investment Trusts offering real estate exposure
+Peer-to-Peer Lending,High,14.0,Low,Platforms connecting borrowers and lenders directly
+Index Funds,Medium,10.0,High,Funds tracking market indexes
+Forex Trading,High,16.0,High,"Trading on currency exchange markets, high risk"
+Commodities,Medium,8.5,Medium,"Investments in physical goods like oil, metals"
+Venture Capital,High,18.0,Low,Investing in startups with high growth potential
+Annuities,Low,6.0,Low,Insurance product providing regular income
+Balanced Funds,Medium,9.0,Medium,Mix of equity and fixed income investments
+Unit Linked Insurance Plans,Medium,8.0,Low,Insurance with investment component
+Treasury Bills,Low,4.0,High,Short-term government securities
+Gold ETFs,Medium,7.0,High,Gold backed ETFs traded on stock exchanges
+Cryptocurrency Staking,High,12.0,Low,Earning rewards for holding cryptocurrencies
+Savings Account,Low,3.0,High,Highly liquid but low returns
+Money Market Funds,Low,4.5,High,Funds investing in short-term debt instruments
+Cryptocurrency Mining,High,20.0,Low,Generating cryptocurrencies by validating transactions
+Collectibles,High,10.0,Low,"Investments in art, antiques, rare items"
+Private Equity,High,15.0,Low,Investments in private companies
+International Stocks,High,11.0,High,Equity investments in foreign markets
+Crowdfunding,Medium,9.0,Low,Pooling small investments in projects or startups
+Savings Bonds,Low,4.5,Low,Government bonds with fixed interest
+International Bonds,Medium,6.5,Medium,Bonds issued by foreign governments or corporations
+Micro-Investing Apps,Medium,7.5,High,Apps that allow investing small amounts frequently
+Certificates of Deposit,Low,5.5,Low,Time deposits with a fixed maturity date and interest
+Green Bonds,Low,6.0,Medium,Bonds funding environmentally friendly projects
+Hedge Funds,High,14.0,Low,Private funds using diverse strategies for high returns
+Employee Stock Purchase Plans,Medium,9.0,Medium,Company shares offered at a discount to employees
+Commodity ETFs,Medium,8.0,High,Funds investing in commodity markets
+Options Trading,High,17.0,High,Trading contracts giving right to buy/sell assets
+Social Impact Investing,Medium,8.5,Medium,Investments aiming for social/environmental impact
+Angel Investing,High,20.0,Low,Funding early-stage startups
+Crowd Lending,High,12.0,Low,Peer lending via online platforms
+Real Estate Crowdfunding,Medium,8.0,Low,Investing in real estate through crowdfunding platforms
+Tax-Free Bonds,Low,6.5,Low,Government bonds with tax benefits
+Venture Debt,High,14.0,Low,Debt financing for startups
+Dividend Stocks,Medium,10.0,High,Stocks providing regular dividend income
+International ETFs,Medium,9.5,High,Funds diversified in global markets
+Robo-Advisors,Medium,8.0,High,Automated investment management platforms
+Cryptocurrency ETFs,High,13.0,High,ETFs focused on cryptocurrencies
+Savings Certificates,Low,5.0,Low,"Fixed returns, offered by banks or governments"
+Fixed Maturity Plans,Low,6.0,Low,Closed-end mutual funds with fixed maturity
